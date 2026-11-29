@@ -23,6 +23,8 @@ Governing decisions: C13, C15, C21. See the [confirmed register](../decisions.md
 
 Support player-chosen community locations and eventual full construction freedom. The fixed refugee arrival point is a special starting condition, not a template requiring every later haven to occupy a predefined hub.
 
+**Confirmed placement policy (D020): no plots.** Players must be able to build repairable constructs at player-selected valid world locations. Do not require a housing plot, predefined lot, authored construction socket or fixed settlement build site. Terrain, collision, reachable access and other explicitly selected placement rules can reject invalid geometry; they are not plot ownership requirements. Exact permissions and restrictions remain O05/O06 work.
+
 Location should create real tradeoffs. Proposed factors include water, food production, wood and stone, road exposure, distance to other refuges, defensible approaches, escape routes, and proximity to corruption or demonic strongholds.
 
 ## Recommended first construction scope
@@ -40,6 +42,8 @@ Define support and placement checks for terrain, collision, reachable interiors,
 Appropriate attackers should have credible interactions with fortifications. Exact wall damage, siege equipment, climbing, tunneling, flying, and portal placement are future design choices, not assumed abilities of every enemy.
 
 ## Destruction and rebuilding
+
+**Confirmed visual target (D019):** provide distinct destroyed, damaged and repaired sprites for these constructs. Their condition must be recognizable in the world without opening a status UI. Select an appropriate asset for each state, preserve the same state for every viewer, and restore the matching visual after save/restart. Exact thresholds, art assets, damaged variants and destroyed-object rebuilding/salvage behavior remain open. The M1-04 single-sprite repair fixture is not completion of this requirement.
 
 Player-established resistance can be completely destroyed. Preserve the consequences and allow rebuilding from what remains under the agreed recovery rules. Proposed remains include ruins, damaged workstations, salvage, abandoned goods, displaced residents, captives, and hostile occupation.
 

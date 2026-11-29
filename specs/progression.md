@@ -2,7 +2,7 @@
 
 Updated: November 29, 2026.
 
-Server creation is implemented and narrowly verified in M1-02; broader progression and gameplay acceptance remain unverified. Confirmed requirements, proposals, and open details retain the statuses stated below. Numerical balance and undecided policies are not silently selected by this document.
+Server creation is implemented and narrowly verified in M1-02. The opt-in M1-04 repair-learning fixture now has automated and two-player/restart evidence; broader progression, world pacing and gameplay acceptance remain unverified. Confirmed requirements, proposals, and open details retain the statuses stated below. Numerical balance and undecided policies are not silently selected by this document.
 
 ## Contract summary
 
@@ -59,11 +59,15 @@ Repeated useful work is still part of survival. Cooking genuinely needed food, s
 
 Compare progression through representative meaningful play, not only gain per click: combat and crafting have different action frequencies, resource costs and opportunities. A lower per-action combat award alone does not establish slower combat advancement. This is the verification approach for D014, not a selected numeric balance formula.
 
+**Confirmed upper bound (D016):** no skill or attribute advancement should be faster than base UO; slower progression is preferred. Crafting being faster than combat is a relative Bastion relationship, not permission to speed crafting up above the base game. Pin the comparison rules/configuration and measure representative elapsed active play before claiming this bound is met. No flat per-action award, early-progress boost or illustrative number is approved merely by earlier examples.
+
 **Confirmed cap policy (D015):** no combined skill-point limit across the character; each individual skill retains a mastery ceiling. Developing one discipline does not consume a shared skill-point budget that forces another discipline down. Exact individual ceilings are not yet selected. D012's learning allowance bounds credit from one genuine repair need, not total lifelong development or how many disciplines a character may learn.
 
 **Proposed, not confirmed:** limit how many disciplines a character can attain grandmaster status in. No number, threshold, prerequisite, grandfathering, switching or loss rule is selected. Grandmaster specialization may distinguish expertise while preserving broad useful skill development; it must not silently become a fixed class system. Attribute ceilings remain a separate unresolved choice.
 
 ## Proposed advancement model and anti-farming controls
+
+**Confirmed isolated prototype (D017):** compare against inherited ModernUO defaults and provisionally target half expected Carpentry gain and one-tenth expected Dexterity gain. Validate active-playtime pacing before claiming a slowdown. While the opt-in repair prototype is enabled, ordinary Survivors receive no inherited automatic skill/stat gains; actions retain their normal results and validated repair is the first implemented learning adapter. Other disciplines need their own meaningful-learning implementation. This is a bounded test configuration, not final balance. See [fixture and comparison contract](../planning-artifacts/m1-04-repair-test-profile.md).
 
 The philosophy above is confirmed. D006 (November 29, 2026) selects server-verified useful outcomes and meaningful failures where appropriate for the first prototype, excluding manufactured repetition. Exact eligibility criteria, rates, caps, and build-change policy remain open. The earlier idea of use-based improvement, with instruction and discoveries opening techniques, remains a proposal; it must not be read as approval for unrestricted gains on every action.
 
@@ -87,7 +91,7 @@ Open decisions include eligible activities and outcomes; which meaningful failed
 
 ## Proposed initial disciplines
 
-For the first bounded learning prototype, D011 confirms repair of a wooden supply container with finite salvaged material, initially associated with Carpentry and Dexterity. D012 confirms one finite learning allowance per genuine need shared by successful work and meaningful failures, with no replenishment from player-created damage. Rates, caps and failure-credit amounts remain open. See the [partially confirmed policy draft](../planning-artifacts/m1-04-learning-policy-proposal.md); this is not an implemented progression system.
+For the first bounded learning prototype, D011 confirms repair of a wooden supply container with finite salvaged material, initially associated with Carpentry and Dexterity. D012 confirms one finite learning allowance per genuine need shared by successful work and meaningful failures, with no replenishment from player-created damage. D017 selects provisional comparison ratios and isolated learning; final rates, caps and failure-credit balance remain open. The [repair fixture verification](../implementation-artifacts/m1-04-verification.md) covers this one implemented adapter, not the full progression system.
 
 Melee weapons, ranged weapons, defense, first aid, medicine, tracking, gathering, cooking, crafting, construction, maintenance, and practical survival are appropriate candidates. The latest opening proposal also introduces hiding and sneaking as mundane survival behaviors. Their mapping to named skills remains open. Exact disciplines, names, numbers, caps, and progression rates remain open.
 

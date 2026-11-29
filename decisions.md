@@ -139,7 +139,17 @@ This is an engineering ordering proposal, not a requirement to answer every ques
 | D014 | 2026-11-29 | Confirmed, pacing direction | Progression is central to the game. Combat skills advance more slowly than crafting; attributes take sustained play to rise. Crafting must feel rewarding and meaningful, while mastery remains difficult to earn. No numeric rates, ratios or time-to-mastery adopted. Maintained in [progression](specs/progression.md#progression-pace-and-mastery). |
 | D015 | 2026-11-29 | Confirmed cap policy; grandmaster limit proposed | Owner clarified: no combined skill-point cap, while individual skill mastery ceilings remain. Exact ceilings are unselected. A possible limit on the number of grandmaster disciplines remains a proposal; no count, qualification or switching rule is adopted. See [progression](specs/progression.md#progression-pace-and-mastery). |
 
+| D016 | 2026-11-29 | Confirmed pacing constraint | Owner explicitly requires no advancement faster than base UO, with slower progression preferred. D014's crafting-faster-than-combat rule is relative within Bastion, not approval to accelerate crafting above the base game. Skills and stats must be tuned and compared against an explicit baseline; precise comparison configuration and numeric rates remain open. See [progression pace](specs/progression.md#progression-pace-and-mastery). |
+
+| D017 | 2026-11-29 | Confirmed prototype rates and isolation | Owner selected inherited ModernUO defaults as the repair comparison, targeting half expected Carpentry gain and one-tenth expected Dexterity gain, subject to active-playtime verification. Owner also approved disabling inherited automatic skill/stat gains for prototype Survivors while retaining ordinary action results; validated repair is initially the only learning adapter. These are provisional rates, not final balance or final mastery ceilings. See [test profile](planning-artifacts/m1-04-repair-test-profile.md). |
+
+
 ## Corrections and superseded directions
+
+### Construction follow-ups — November 29, 2026
+
+- **D019 — Confirmed visual target:** repairable/buildable constructs require distinct destroyed, damaged and repaired sprites so condition is visible in-world. The one-sprite repair fixture does not yet satisfy this target. State thresholds, asset selection and destruction/rebuild semantics remain open.
+- **D020 — Confirmed placement policy:** players can build these constructs at player-selected valid world locations; there are no plots or predefined build-site requirements. Terrain, collision and access validation remain necessary. The fixed owner-seeded repair fixture is an engineering test, not the eventual player construction system. Maintained in [construction](specs/construction.md).
 
 Preserve these corrections when converting the discussion into permanent specifications:
 

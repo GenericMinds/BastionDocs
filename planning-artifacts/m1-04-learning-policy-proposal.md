@@ -1,6 +1,6 @@
 # First meaningful-learning prototype
 
-November 29, 2026. **Partially confirmed; remaining policy is proposed, not ready for implementation.** D006 confirms useful server-verified outcomes and meaningful failures, excluding manufactured repetition. D011 selects the repair activity and initial mappings; D012 selects a finite per-need allowance shared by successful work and meaningful failures. This document makes a concrete candidate for remaining O07 choices; it does not add a finished progression system or canon.
+November 29, 2026. **Prototype implemented and narrowly verified; final balance remains open.** D006 confirms useful server-verified outcomes and meaningful failures, excluding manufactured repetition. D011 selects the repair activity and initial mappings; D012 selects a finite per-need allowance shared by successful work and meaningful failures. This document makes a concrete candidate for remaining O07 choices; it does not add a finished progression system or canon.
 
 ## Recommended first activity
 
@@ -31,7 +31,9 @@ D014 establishes the pace: crafting progresses faster than combat, attributes ad
 
 Show a concise result such as “Repair improved,” “The repair failed,” or “This work no longer teaches you,” alongside the normal resource/result feedback. Show earned skill/stat credit distinctly from base attributes. Avoid claiming the entire progression UI is covered by this prototype.
 
-Rates, caps, success probabilities, material cost, useful condition per attempt, failure credit and attribute conversion are **not adopted**. Use deterministic test configuration to prove award/no-award and persistence before playtest tuning; those fixtures must not silently become production balance. Existing stock low-skill, regular skill and stat gains must not award a second time for this activity. The implementation must explicitly state which other gain routes remain enabled or blocked before ordinary playtesting.
+D016 additionally forbids faster advancement than base UO and prefers slower advancement. Establish the comparison baseline before adopting repair-learning gains; illustrative flat gains from discussion are not approved tuning. Do not label a gain multiplier “slower” without accounting for opportunity frequency, success/failure credit and stat-gain timing.
+
+D017 selects provisional rate ratios; final caps, success probabilities, material cost, useful condition per attempt and failure credit are **not adopted as game balance**. The linked test profile supplies disposable engineering inputs. Use deterministic test configuration to prove award/no-award and persistence before playtest tuning; those fixtures must not silently become production balance. Existing stock low-skill, regular skill and stat gains must not award a second time for this activity. The implementation must explicitly state which other gain routes remain enabled or blocked before ordinary playtesting.
 
 ## Acceptance examples for the eventual spec
 
@@ -46,10 +48,10 @@ Rates, caps, success probabilities, material cost, useful condition per attempt,
 | Final eligible player leaves during timed work | Work pauses; restart does not finish it through elapsed wall-clock time. |
 | Further genuinely needed work in the same discipline | Eligible within challenge/need policy; no forced task rotation. |
 
-## Owner choices needed before coding
+## Selected prototype and remaining balance work
 
 - Resolved by D011: repair/Carpentry/Dexterity is the first fixture.
 - Resolved by D012: use a finite allowance per genuine need shared by successful work and meaningful failures; manufactured damage does not mint more allowance.
-- Select provisional playtest gains, individual mastery ceilings and failure credit under D014–D015. No grandmaster-count limit, final balance or respecialization policy is implied by approving the activity.
+- D017 selects provisional half-reference Carpentry and one-tenth-reference Dexterity rates plus isolated Survivor learning. The [test profile](m1-04-repair-test-profile.md) specifies disposable fixture inputs and a pinned comparison; final ceilings, failure credit and world pacing remain balance work. No grandmaster-count limit or respecialization policy is implied.
 
-Authority: [progression specification](../specs/progression.md), [D006 and O07](../decisions.md), and [bounded M1 plan](m1-implementation-plan.md). Implementation readiness requires resolving the choices above and writing the bounded M1-04 build spec.
+Authority: [progression specification](../specs/progression.md), [D006 and O07](../decisions.md), and [bounded M1 plan](m1-implementation-plan.md). Implementation is tracked in the [bounded M1-04 build spec](../implementation-artifacts/spec-m1-04-repair-learning.md); tests and live evidence must be recorded before it is called verified.
