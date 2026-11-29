@@ -13,6 +13,8 @@ This is the current work overview. The owner identified **Crafting Overhaul** an
 
 ## Completed components
 
+[Direct character creation](implementation-artifacts/spec-skip-survivor-page.md) now submits from appearance/name and removes the redundant Survivor page. Automated flow verification passed; final visual/live-flow acceptance remains to be checked.
+
 Initial Story-Locked Disciplines is complete: [verification](implementation-artifacts/discipline-availability-verification.md). Story unlocks are deferred; main-runtime rollout remains separate. See the [completed-work register](milestones/completed-work.md) for all delivered prototypes and limits.
 
 ## Work records
