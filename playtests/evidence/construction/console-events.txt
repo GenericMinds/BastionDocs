@@ -1,0 +1,42 @@
+Source: first-run.log
+[15:58:53 INF] Loading world <s:Server.World>
+[15:58:53 INF] Loading world done (69 items, 8 mobiles) (0.07 seconds) <s:Server.World>
+[16:00:00 INF] Writing world save snapshot <s:Server.World>
+[16:00:00 INF] Writing world save snapshot done (0.04 seconds) <s:Server.World>
+[16:05:00 INF] Writing world save snapshot <s:Server.World>
+[16:05:00 INF] Writing world save snapshot done (0.04 seconds) <s:Server.World>
+[16:07:07 INF] Writing world save snapshot <s:Server.World>
+[16:07:07 INF] Writing world save snapshot done (0.03 seconds) <s:Server.World>
+[16:07:51 INF] Writing world save snapshot <s:Server.World>
+[16:07:51 INF] Writing world save snapshot done (0.03 seconds) <s:Server.World>
+shutdown
+[16:07:53 INF] Shutting down <s:Server.Core>
+Source: second-run.log
+[16:08:32 INF] Loading world <s:Server.World>
+[16:08:32 INF] Loading world done (75 items, 9 mobiles) (0.04 seconds) <s:Server.World>
+[16:10:00 INF] Writing world save snapshot <s:Server.World>
+[16:10:00 INF] Writing world save snapshot done (0.07 seconds) <s:Server.World>
+[16:13:51 INF] Writing world save snapshot <s:Server.World>
+[16:13:51 INF] Writing world save snapshot done (0.03 seconds) <s:Server.World>
+shutdown
+[16:13:51 INF] Shutting down <s:Server.Core>
+Source: third-run.log
+[16:14:05 INF] Loading world <s:Server.World>
+[16:14:05 INF] Loading world done (76 items, 8 mobiles) (0.03 seconds) <s:Server.World>
+[16:15:00 INF] Writing world save snapshot <s:Server.World>
+[16:15:00 INF] Writing world save snapshot done (0.05 seconds) <s:Server.World>
+[16:20:00 INF] Writing world save snapshot <s:Server.World>
+[16:20:00 INF] Writing world save snapshot done (0.02 seconds) <s:Server.World>
+[16:25:00 INF] Writing world save snapshot <s:Server.World>
+[16:25:00 INF] Writing world save snapshot done (0.04 seconds) <s:Server.World>
+[16:26:24 INF] Writing world save snapshot <s:Server.World>
+[16:26:24 INF] Writing world save snapshot done (0.03 seconds) <s:Server.World>
+shutdown
+[16:26:25 INF] Shutting down <s:Server.Core>
+Source: server-console.log
+[16:26:52 INF] Loading world <s:Server.World>
+[16:26:52 INF] Loading world done (76 items, 8 mobiles) (0.04 seconds) <s:Server.World>
+[16:28:41 INF] Writing world save snapshot <s:Server.World>
+[16:28:41 INF] Writing world save snapshot done (0.05 seconds) <s:Server.World>
+shutdown
+[16:28:42 INF] Shutting down <s:Server.Core>

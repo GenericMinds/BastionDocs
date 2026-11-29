@@ -2,7 +2,7 @@
 
 Updated: November 29, 2026.
 
-Design baseline; gameplay implementation and acceptance have not been verified. Confirmed requirements, proposals, and open details retain the statuses stated below. Numerical balance and undecided policies are not silently selected by this document.
+The bounded supply-pile prototype is implemented, reviewed and verified through automated tests and isolated two-player/restart checks. Broader construction acceptance and final balance remain unverified. Confirmed requirements, proposals, and open details retain the statuses stated below.
 
 ## Contract summary
 
@@ -42,6 +42,24 @@ Define support and placement checks for terrain, collision, reachable interiors,
 Appropriate attackers should have credible interactions with fortifications. Exact wall damage, siege equipment, climbing, tunneling, flying, and portal placement are future design choices, not assumed abilities of every enemy.
 
 ## Destruction and rebuilding
+
+### Approved supply-pile prototype
+
+The [construction implementation spec](../implementation-artifacts/spec-player-construct-lifecycle.md) defines the completed bounded slice. [Verification](../implementation-artifacts/construct-lifecycle-verification.md) separates automated checks, actual client observations and remaining integration limits; [operations](../operations/construction-prototype.md) explains activation and tool provisioning.
+
+- Build a three-piece wooden supply pile at a valid player-selected location without a plot. Use the installed matching intact, damaged and destroyed art for this prototype.
+- Use a carpentry hammer for building, repairing and rebuilding, including the existing repair activity. Survivors still start with their dagger and required backpack; hammers must be acquired in the world.
+- Storage and repair remain shared. Destruction spills the actual stored items onto the ground once and leaves a wreck that players can rebuild using materials. Rebuilding does not recreate spilled goods.
+- Hostiles prefer fighting players, then attack nearby constructs within their existing territory restrictions. Each attack deals **5% of maximum condition**, not remaining condition. The prototype interval is five active seconds. Twenty hits destroy a fully repaired pile; multiple enemies can shorten the time to destruction.
+- New construction, enemy damage and rebuilding create no learning allowance. Existing approved repair needs retain their finite shared allowance. Trusted hostile incidents that can create new learning needs require separate design and implementation.
+
+Provisional test costs are 10 salvaged wood and 10 active seconds to build. Repair/rebuild attempts cost one wood and five active seconds; successful work restores 20 condition points. These are disposable prototype settings, not final construction economy or siege balance. Private ownership, demolition, the wider catalog and long-term tool economy remain open.
+
+### Clearing ruins and preserving generated geography
+
+**Confirmed target:** other players may clear destroyed player-built constructs, allowing demolished or abandoned player settlements to be reclaimed. Authored and procedurally generated structures must never be permanently cleared by players; preserve the original world layout. Removal eligibility must use persistent construction origin, not current condition or visual appearance. Damage and repair are separate from permanent removal.
+
+Recommended first clearing interaction: a timed hammer action on a player-built wreck, leaving spilled goods untouched and producing no materials or learning. Exact action timing and handling of intact abandoned player buildings remain open. Do not infer an abandonment timeout or permission to demolish intact structures from the wreck-clearing requirement. Clearing is a follow-up to the current lifecycle implementation and is not yet implemented or verified.
 
 **Confirmed visual target (D019):** provide distinct destroyed, damaged and repaired sprites for these constructs. Their condition must be recognizable in the world without opening a status UI. Select an appropriate asset for each state, preserve the same state for every viewer, and restore the matching visual after save/restart. Exact thresholds, art assets, damaged variants and destroyed-object rebuilding/salvage behavior remain open. The M1-04 single-sprite repair fixture is not completion of this requirement.
 
