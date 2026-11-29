@@ -131,6 +131,11 @@ This is an engineering ordering proposal, not a requirement to answer every ques
 
 | D010 | 2026-11-29 | Confirmed, engineering standard | Owner requires removal of base code when it becomes orphaned and unused, including old class templates. Apply cleanup alongside replacements after reference, runtime-registration, and save-compatibility checks. Retain documented live dependencies until safely replaced or migrated. See the maintained [cleanup standard](specs/stock-content.md#cleanup-sequence). |
 
+| D011 | 2026-11-29 | Confirmed, learning prototype activity | Owner selected repairing a damaged wooden supply container using finite salvaged material, initially teaching Carpentry and Dexterity as tunable prototype mappings. This does not approve learning allowances, rates/caps, failure credit, or final opening lore. See the [learning policy draft](planning-artifacts/m1-04-learning-policy-proposal.md). |
+| D012 | 2026-11-29 | Confirmed, learning eligibility direction | Each genuine repair need has a finite learning allowance shared by successful work and meaningful failures. Player-created damage does not create new allowance; genuinely new useful work in the same discipline can still teach. Rates/caps and the amount credited for failure remain open. See the [learning policy draft](planning-artifacts/m1-04-learning-policy-proposal.md). |
+
+| D013 | 2026-11-29 | Confirmed, local asset baseline | Owner agreed to copy installed UO art/data into a local Bastion asset workspace as a temporary baseline, exclude originals from Git, and replace them incrementally. This does not establish an independent asset pack or approve redistribution. GitHub remote creation remains separate. See [asset plan](planning-artifacts/bastion-assets-plan.md). |
+
 ## Corrections and superseded directions
 
 Preserve these corrections when converting the discussion into permanent specifications:

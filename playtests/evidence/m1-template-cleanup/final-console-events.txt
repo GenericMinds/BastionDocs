@@ -1,0 +1,4 @@
+[14:41:01 INF] Loading world done (57 items, 6 mobiles) (0.03 seconds) <s:Server.World>
+[14:42:52 INF] Saving world done (0.01 seconds) <s:Server.World>
+[14:42:52 INF] Writing world save snapshot done (0.03 seconds) <s:Server.World>
+[14:43:08 INF] Shutting down <s:Server.Core>

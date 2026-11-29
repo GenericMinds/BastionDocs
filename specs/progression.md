@@ -77,6 +77,8 @@ Open decisions include eligible activities and outcomes; which meaningful failed
 
 ## Proposed initial disciplines
 
+For the first bounded learning prototype, D011 confirms repair of a wooden supply container with finite salvaged material, initially associated with Carpentry and Dexterity. D012 confirms one finite learning allowance per genuine need shared by successful work and meaningful failures, with no replenishment from player-created damage. Rates, caps and failure-credit amounts remain open. See the [partially confirmed policy draft](../planning-artifacts/m1-04-learning-policy-proposal.md); this is not an implemented progression system.
+
 Melee weapons, ranged weapons, defense, first aid, medicine, tracking, gathering, cooking, crafting, construction, maintenance, and practical survival are appropriate candidates. The latest opening proposal also introduces hiding and sneaking as mundane survival behaviors. Their mapping to named skills remains open. Exact disciplines, names, numbers, caps, and progression rates remain open.
 
 Preserve open development across mundane disciplines. Future exceptional callings should add choices and commitments without requiring a conventional fixed class or a complete character reroll. The difficult future Hallowed journey remains a separate requirement, not a generic shortcut to maximum ordinary stats or skills.

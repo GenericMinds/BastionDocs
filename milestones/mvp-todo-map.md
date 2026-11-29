@@ -204,7 +204,7 @@ flowchart TD
 
 ### Recommended next work packet
 
-**M1-01 through M1-03 implemented within their bounded scope. Next: remove the remaining orphaned server creation branch, then specify M1-04 learning eligibility.** [Client creation evidence](../implementation-artifacts/m1-03-verification.md) and [server cleanup candidate](../planning-artifacts/m1-source-audit.md#d010-cleanup-follow-up-after-survivor-replacement). M1-04 needs concrete useful outcomes, eligible failures, repetition boundaries and tunable rates/caps before coding. Inherited timer conversion remains separate work.
+**M1-01 through M1-03 implemented within their bounded scope. Server orphan cleanup is also complete. Next: settle M1-04 learning rates/caps and failure credit.** [Client creation evidence](../implementation-artifacts/m1-03-verification.md) and [server cleanup evidence](../planning-artifacts/m1-source-audit.md#d010-cleanup-follow-up-after-survivor-replacement). D011–D012 select repair/Carpentry/Dexterity and a finite allowance per genuine need; see the [policy draft](../planning-artifacts/m1-04-learning-policy-proposal.md) for remaining choices before coding. Inherited timer conversion remains separate work.
 
 The [source audit](../planning-artifacts/m1-source-audit.md) and [bounded M1 plan](../planning-artifacts/m1-implementation-plan.md) are complete. D005–D007 record the owner’s prototype directions. The following inspection scope remains the basis for implementation and follow-up audits:
 

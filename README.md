@@ -16,6 +16,8 @@ Documentation baseline established; M0 is in progress. Both Release builds passe
 
 ## World and lore
 
+Subsequent work: server orphaned starter-template cleanup passed a zero-warning build, all 2,544 tests and isolated world loading/save/restart; see [evidence](implementation-artifacts/m1-server-template-cleanup-verification.md). D011–D012 select the first repair-learning activity and finite per-need allowance, with rates/caps still open. D013 establishes the ignored local UO asset baseline in the new BastionAssets repository; client login/rendering from that copy passed. No independent asset pack or GitHub asset remote is claimed.
+
 - [World, tone, vocabulary, and unresolved truths](lore/world.md)
 - [Starting region and proposed forest chapel opening](lore/starting-region.md)
 - [Demons and cultists](lore/enemies.md)
@@ -37,6 +39,9 @@ Documentation baseline established; M0 is in progress. Both Release builds passe
 
 ## Engineering and delivery
 
+- [BastionAssets local baseline and replacement plan](planning-artifacts/bastion-assets-plan.md)
+- [First learning policy: confirmed choices and remaining proposals](planning-artifacts/m1-04-learning-policy-proposal.md)
+- [Server orphaned-template cleanup evidence](implementation-artifacts/m1-server-template-cleanup-verification.md)
 - [Architecture and inspected revisions](architecture.md)
 - [Operations and verification boundaries](operations.md)
 - [BMAD setup and recovery](operations/bmad.md)
