@@ -125,6 +125,10 @@ This is an engineering ordering proposal, not a requirement to answer every ques
 | D006 | 2026-11-29 | Confirmed, prototype direction | Owner selected learning from server-verified useful outcomes and meaningful failures where appropriate; manufactured repetition is excluded. O07 remains partially open for eligibility details, rates, caps and build-change policy. |
 | D007 | 2026-11-29 | Confirmed, first pause implementation | Connected in-world ordinary players advance gameplay, including AFK. Staff-only sessions do not. Character selection and NPCs do not count. The approved [M1-01 spec](implementation-artifacts/spec-m1-01-active-time.md) further confirms connected dead players count and eligibility uses current character access, not account ownership. O09's first implementation policy is resolved; [verification](implementation-artifacts/m1-01-verification.md) covers the bounded clock/probe, not all gameplay timers. |
 
+| D008 | 2026-11-29 | Confirmed, tunable creation prototype | Approved M1-02 spec selects human-only Survivors with functional raw Strength/Dexterity/Intelligence 20/20/20, zero earned advancement, and cosmetic peasant rags without protection or economic/material yield. Retain base carrying/regeneration formulas; remove hidden human effective-skill floor. New Haven remains disposable test geography. See [creation verification](implementation-artifacts/m1-02-verification.md); resource/survival balance and M1-03 presentation remain unfinished. |
+
+| D009 | 2026-11-29 | Confirmed, supersedes D008 clothing choice | Owner removed the robe/rags grant. New Survivors receive only the dagger and required container; appearance uses the built-in human body undergarments. No equipment item represents those undergarments. Keep SurvivorRags only to load earlier disposable saves; do not migrate existing characters. Other D008 baseline choices remain. |
+
 ## Corrections and superseded directions
 
 Preserve these corrections when converting the discussion into permanent specifications:

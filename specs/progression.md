@@ -2,7 +2,7 @@
 
 Updated: November 29, 2026.
 
-Design baseline; gameplay implementation and acceptance have not been verified. Confirmed requirements, proposals, and open details retain the statuses stated below. Numerical balance and undecided policies are not silently selected by this document.
+Server creation is implemented and narrowly verified in M1-02; broader progression and gameplay acceptance remain unverified. Confirmed requirements, proposals, and open details retain the statuses stated below. Numerical balance and undecided policies are not silently selected by this document.
 
 ## Contract summary
 
@@ -15,7 +15,7 @@ Design baseline; gameplay implementation and acceptance have not been verified. 
 | Time / persistence | Timed learning uses gameplay time; retained eligibility survives reconnect/restart. |
 | Failure / recovery | Reject creation bypasses and replayed gains; prevent repetition farming without making repeated useful work unplayable. |
 
-O15 determines functional starting attributes, O07 the actual gain policy, and O18 recognition. None has been assigned numeric defaults. Early and late equipment acquisition is governed jointly with [economy](economy.md).
+D008 and the approved M1-02 spec select prototype functional Strength/Dexterity/Intelligence 20/20/20, with zero earned advancement, human-only creation; D009 supersedes the clothing choice with built-in body undergarments and no clothing item. These values remain tunable. O07 governs the unfinished gain policy and O18 recognition. Early and late equipment acquisition is governed jointly with [economy](economy.md).
 
 Governing decisions: C04, C23, C30–C34, C36–C37, C40. See the [confirmed register](../decisions.md) and [acceptance catalog](../milestones/acceptance.md).
 
@@ -29,15 +29,19 @@ Demons, empowered hostile cultists, mutations, abominations, and their supernatu
 
 MVP character creation offers Survivor as its only class. The character is a nobody peasant, with no established fame, glory, renown, or special standing. Remove selectable combat, crafting, magical, and advanced profession templates from the player flow. There is no starting skill allocation, stat allocation, or background package that grants a developed build. Appearance and naming choices can remain, subject to the setting.
 
-Grant exactly one dagger as starting gameplay gear. No armor, additional weapon, profession tools, food, water, gold, potions, or other supplies are included. Any appearance-only peasant clothing is a presentation decision to document and must not quietly grant armor or other gameplay benefits. Engine-required bookkeeping objects and a valid container root are not permission to insert a starter kit.
+Grant exactly one dagger as starting gameplay gear. No armor, additional weapon, profession tools, food, water, gold, potions, or other supplies are included. D009 selects built-in human body undergarments with no granted clothing item. Engine-required bookkeeping objects and a valid container root are not permission to insert a starter kit.
 
 Start all player-trained skills at zero and award no earned stat advancement at creation. Survivor is a starting condition, not a permanent exclusive skill tree. A player can later combine mundane disciplines according to their needs and interests without choosing another class or recreating the character.
 
-**Confirmed prototype direction (D005, November 29, 2026): retain functional base attributes and show earned advancement separately, starting at zero.** The owner's requirement is “no stats or skills at start.” Exact raw Strength/Dexterity/Intelligence values, their presentation, and base resource formulas have not been specified. The selected representation separates minimum human functionality from earned advancement: zero earned stat development, while basic health, movement, stamina, carrying, and interaction remain usable. If a nonzero engine baseline or independent base resource value is necessary, document it explicitly and apply it equally. Do not silently accept stock starting allocations, profession bonuses, or unexplained trained stats. Do not blindly zero fields in a way that makes the character unable to act.
+**Confirmed prototype direction (D005, November 29, 2026): retain functional base attributes and show earned advancement separately, starting at zero.** The owner's requirement is “no stats or skills at start.” D008 subsequently selects tunable raw Strength/Dexterity/Intelligence 20/20/20; M1-03 presentation and survival-resource tuning remain unfinished. The selected representation separates minimum human functionality from earned advancement: zero earned stat development, while basic health, movement, stamina, carrying, and interaction remain usable. If a nonzero engine baseline or independent base resource value is necessary, document it explicitly and apply it equally. Do not silently accept stock starting allocations, profession bonuses, or unexplained trained stats. Do not blindly zero fields in a way that makes the character unable to act.
 
 The fresh Survivor must be able to enter the actual survival loop: obtain basic supplies, use simple equipment, attempt appropriate introductory crafting or repairs, help refugees, and contribute to basic safety. Exact recipes and success rates remain balance work. Basic participation must not require hours of preliminary practice, staff-granted skills, or a high-stat template.
 
 Enforce the resulting creation state on ModernUO as well as in TazUO's presentation. Hiding a profession or allocation screen alone is insufficient. Normal player accounts, alternative creation routes, and submitted creation values must all produce the intended Survivor state. Administrative test characters must remain distinguishable from ordinary starts.
+
+## Implemented creation boundary
+
+M1-02 enforces the approved server creation baseline through a persisted Survivor subtype, zero trained Base, no hidden racial skill floor, fixed disposable arrival, single ordinary dagger and no clothing item (D009; built-in body undergarments only). Staff and existing stock characters retain their paths. See [verification and limitations](../implementation-artifacts/m1-02-verification.md). The approved spec supersedes earlier numeric/race/clothing open questions only for this tunable prototype. The later learning ledger and M1-03 client presentation are not implemented.
 
 ## Confirmed progression philosophy
 

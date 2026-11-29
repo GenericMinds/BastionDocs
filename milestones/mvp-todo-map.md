@@ -90,7 +90,7 @@ flowchart TD
 **Milestone:** M1, tuning in M4. **Depends on:** foundation; K03–K04 for timed/persisted learning; W02 for field testing.
 
 - [ ] **P01** Specify functional starting attributes/resources and their presentation with zero earned advancement; decide appearance-only clothing treatment (O15).
-- [ ] **P02** Implement Survivor-only creation in client and server: truthful zero trained skills, no allocation/profession bonuses, no starting reputation, one ordinary dagger, no other gameplay supplies.
+- [ ] **P02** Server portion verified in [M1-02](../implementation-artifacts/m1-02-verification.md); client presentation remains M1-03. Implement Survivor-only creation in client and server: truthful zero trained skills, no allocation/profession bonuses, no starting reputation, one ordinary dagger, no other gameplay supplies.
 - [ ] **P03** Specify the first skill/stat advancement policy, including failed attempts, repeated useful work, trivial loops, caps, and feedback (O07). Do not silently adopt daily quotas or forced activity rotation.
 - [ ] **P04** Audit all gain routes and enforce that policy on the server, separating action results from learning eligibility. Persist any required eligibility/deduplication state.
 - [ ] **P05** Demonstrate basic mundane interaction/combat and useful survival work from the actual start; demonstrate both skill and stat development and open development across disciplines.
@@ -204,7 +204,7 @@ flowchart TD
 
 ### Recommended next work packet
 
-**M1-01 implemented: persisted active time and a timed test operation.** See [verification](../implementation-artifacts/m1-01-verification.md) for exact coverage and remaining limits. Continue with the bounded M1 plan; inherited timer conversion remains separate work.
+**M1-01 and M1-02 implemented within their bounded scope. Next: M1-03 Survivor creation UI.** [M1-02 evidence](../implementation-artifacts/m1-02-verification.md). See [verification](../implementation-artifacts/m1-01-verification.md) for exact coverage and remaining limits. Continue with the bounded M1 plan; inherited timer conversion remains separate work.
 
 The [source audit](../planning-artifacts/m1-source-audit.md) and [bounded M1 plan](../planning-artifacts/m1-implementation-plan.md) are complete. D005–D007 record the owner’s prototype directions. The following inspection scope remains the basis for implementation and follow-up audits:
 

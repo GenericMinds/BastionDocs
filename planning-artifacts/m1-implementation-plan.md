@@ -38,4 +38,4 @@ The original region, essential NPC roster/protection (O01), safe return (O03), f
 
 ## Immediate next action
 
-Proceed to **M1-02**, server-owned Survivor creation, with M1-03 providing the matching client flow. Confirm prototype base values, appearance-only clothing and race presentation before dependent implementation. M1-01 is complete for the clock/probe only; connected dead ordinary players count under the owner-confirmed policy. Full-world timer integration remains unfinished.
+M1-02 server-owned creation is implemented with automated and ordinary-client restart evidence; see [verification and remaining limits](../implementation-artifacts/m1-02-verification.md). The approved prototype uses human 20/20/20 with zero earned advancement and no clothing grant (D009; built-in human body undergarments). Proceed to **M1-03** for matching client presentation after M1-02 review. M1-01 is complete for the clock/probe only; connected dead ordinary players count under the owner-confirmed policy. Full-world timer integration remains unfinished.

@@ -1,0 +1,9 @@
+[13:59:10 INF] Loading world done (51 items, 3 mobiles) (0.05 seconds) <s:Server.World>
+[13:59:49 INF] Login: 127.0.0.1: New character being created (account=survivorverify, character=Dagger Only, serial=0x00000004, started.city=Disposable Survivor test arrival, started.location=(3503, 2574, 14), started.map=Trammel) <s:Server.Engines.CharacterCreation.CharacterCreation>
+[14:00:00 INF] Saving world done (0.01 seconds) <s:Server.World>
+[14:00:00 INF] Writing world save snapshot done (0.03 seconds) <s:Server.World>
+[14:00:33 INF] Saving world done (0.00 seconds) <s:Server.World>
+[14:00:33 INF] Writing world save snapshot done (0.03 seconds) <s:Server.World>
+[14:00:56 INF] Loading world done (53 items, 4 mobiles) (0.03 seconds) <s:Server.World>
+[14:01:38 INF] Saving world done (0.01 seconds) <s:Server.World>
+[14:01:38 INF] Writing world save snapshot done (0.04 seconds) <s:Server.World>

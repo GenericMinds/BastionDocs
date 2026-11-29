@@ -1,0 +1,15 @@
+[13:44:32 INF] Loading world done (48 items, 2 mobiles) (0.06 seconds) <s:Server.World>
+[13:45:00 INF] Saving world done (0.02 seconds) <s:Server.World>
+[13:45:00 INF] Writing world save snapshot done (0.06 seconds) <s:Server.World>
+[13:46:48 INF] Saving world done (0.00 seconds) <s:Server.World>
+[13:46:48 INF] Writing world save snapshot done (0.03 seconds) <s:Server.World>
+[13:47:37 INF] Saving world done (0.00 seconds) <s:Server.World>
+[13:47:37 INF] Writing world save snapshot done (0.05 seconds) <s:Server.World>
+[13:48:33 INF] Saving world done (0.00 seconds) <s:Server.World>
+[13:48:33 INF] Writing world save snapshot done (0.05 seconds) <s:Server.World>
+[13:48:42 INF] Shutting down <s:Server.Core>
+[13:48:51 INF] Loading world done (51 items, 3 mobiles) (0.03 seconds) <s:Server.World>
+[13:50:00 INF] Saving world done (0.02 seconds) <s:Server.World>
+[13:50:00 INF] Writing world save snapshot done (0.04 seconds) <s:Server.World>
+[13:50:19 INF] Saving world done (0.00 seconds) <s:Server.World>
+[13:50:19 INF] Writing world save snapshot done (0.03 seconds) <s:Server.World>
