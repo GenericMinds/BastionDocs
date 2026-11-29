@@ -129,6 +129,8 @@ This is an engineering ordering proposal, not a requirement to answer every ques
 
 | D009 | 2026-11-29 | Confirmed, supersedes D008 clothing choice | Owner removed the robe/rags grant. New Survivors receive only the dagger and required container; appearance uses the built-in human body undergarments. No equipment item represents those undergarments. Keep SurvivorRags only to load earlier disposable saves; do not migrate existing characters. Other D008 baseline choices remain. |
 
+| D010 | 2026-11-29 | Confirmed, engineering standard | Owner requires removal of base code when it becomes orphaned and unused, including old class templates. Apply cleanup alongside replacements after reference, runtime-registration, and save-compatibility checks. Retain documented live dependencies until safely replaced or migrated. See the maintained [cleanup standard](specs/stock-content.md#cleanup-sequence). |
+
 ## Corrections and superseded directions
 
 Preserve these corrections when converting the discussion into permanent specifications:

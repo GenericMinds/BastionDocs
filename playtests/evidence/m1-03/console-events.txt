@@ -1,0 +1,16 @@
+[14:10:40 INF] Loading world done (53 items, 4 mobiles) (0.07 seconds) <s:Server.World>
+[14:12:13 INF] Login: 127.0.0.1: New character being created (account=survivorverify, character=UI SurvUI Suivor, serial=0x00000005, started.city=Disposable Survivor test arrival, started.location=(3503, 2574, 14), started.map=Trammel) <s:Server.Engines.CharacterCreation.CharacterCreation>
+[14:12:46 INF] Saving world done (0.01 seconds) <s:Server.World>
+[14:12:46 INF] Writing world save snapshot done (0.05 seconds) <s:Server.World>
+[14:12:47 INF] Shutting down <s:Server.Core>
+[14:13:06 INF] Loading world done (55 items, 5 mobiles) (0.03 seconds) <s:Server.World>
+[14:13:50 INF] Saving world done (0.01 seconds) <s:Server.World>
+[14:13:50 INF] Writing world save snapshot done (0.04 seconds) <s:Server.World>
+[14:13:51 INF] Shutting down <s:Server.Core>
+[14:14:44 INF] Loading world done (55 items, 5 mobiles) (0.03 seconds) <s:Server.World>
+[14:15:00 INF] Saving world done (0.01 seconds) <s:Server.World>
+[14:15:00 INF] Writing world save snapshot done (0.04 seconds) <s:Server.World>
+[14:15:17 INF] Login: 127.0.0.1: New character being created (account=survivorverify, character=Alden, serial=0x00000006, started.city=Disposable Survivor test arrival, started.location=(3503, 2574, 14), started.map=Trammel) <s:Server.Engines.CharacterCreation.CharacterCreation>
+[14:15:49 INF] Saving world done (0.00 seconds) <s:Server.World>
+[14:15:49 INF] Writing world save snapshot done (0.03 seconds) <s:Server.World>
+[14:15:50 INF] Shutting down <s:Server.Core>

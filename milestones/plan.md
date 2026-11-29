@@ -65,7 +65,7 @@ The [MVP todo map](mvp-todo-map.md) owns the actionable task checklist and depen
 | Milestone | State | Evidence / next boundary |
 | --- | --- | --- |
 | M0 | In progress | Documentation/tooling baseline complete; both Release builds and existing tests passed. F01–F07 now complete: data compatibility, two-client connection, save/restart, and isolated restore passed. Initial source audit and M1 stories are recorded; D005–D007 narrow key choices. Detailed baseline/learning criteria and essential roster remain. See [M1 plan](../planning-artifacts/m1-implementation-plan.md). See [runtime evidence](../operations/foundation-runtime.md). |
-| M1 | Not started in this work | Await foundation, functional starting baseline, first progression policy, and opening choices. |
+| M1 | In progress | Persisted active-time probe and server-owned Survivor creation verified; matching client UI is implemented and reviewed with 181 tests plus live creation/reconnect evidence. Learning eligibility, shared supplies, and opening choices remain. See the [M1 plan](../planning-artifacts/m1-implementation-plan.md). |
 | M2 | Not started in this work | Needs persistent identities, permissions, provisions, and a usable construction catalog. |
 | M3 | Not started in this work | Needs trained/equipped defenders, threat policy, and loss semantics. |
 | M4 | Not started in this work | Full-loop evidence and endurance tuning follow working component tests. |

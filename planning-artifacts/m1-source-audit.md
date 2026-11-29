@@ -69,3 +69,9 @@ Begin with the active-time/persistence foundation, followed by server-enforced S
 The inspected seams support starting in UOContent and the client. No engine edit is authorized or made by this plan. If complete pause coverage requires changes under Projects/Server, first produce a concrete scoped proposal under the server repository's explicit-request rule. Do not claim an isolated clock test proves a paused world.
 
 K01's initial integration audit is complete. K06's full enabled-system timer inventory, P04's comprehensive gain-route enforcement, W05's isolation, and all implementation/acceptance tasks remain unfinished.
+
+## D010 cleanup follow-up after Survivor replacement
+
+The owner now requires removal of orphaned inherited code alongside replacement work; see the [cleanup standard](../specs/stock-content.md#cleanup-sequence). M1-03 removes the client profession/trade/city screens and their exclusive profession loader, retaining shared cosmetic data and required city metadata.
+
+Next server cleanup candidate: `Projects/UOContent/Engines/Character Creation/CharacterCreation.cs` still contains the ordinary-player stock-grant branch after the new Survivor early return. The factory now creates SurvivorMobile for ordinary accounts, so that branch appears unreachable. Audit its private grant/stat/skill helpers and profession data consumers, remove the orphaned subset, and verify staff creation plus existing-save loading. This follow-up is not a claim that all profession data or stock item types are unused; M1-03 changes no server code.

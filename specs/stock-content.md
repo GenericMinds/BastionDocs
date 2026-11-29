@@ -32,7 +32,9 @@ The intended result is our world and our rules. Use selective replacement and cl
 
 ## Cleanup sequence
 
-Establish a working baseline, replace world initialization, disable incompatible behavior, prove the custom gameplay loop, and then remove verified unused source in manageable groups. Check compile-time references, registration hooks, assets, and save compatibility together. Recheck fresh startup and representative save loading after meaningful removals.
+**Confirmed engineering standard (D010):** remove inherited code when it becomes orphaned and no longer used. Replacement work includes deleting obsolete class/profession templates, unreachable screens, and their unused helpers once verified; do not leave them indefinitely merely because they came from upstream. Apply this as each affected feature is replaced, without waiting for the whole custom gameplay loop.
+
+Check compile-time references, runtime registrations, reflection, assets, and save compatibility before declaring code unused. Retain shared foundations and types still needed by supported saves; record the concrete dependency and migration prerequisite with the affected implementation. For example, D009 retains SurvivorRags to load earlier disposable saves. Recheck builds and relevant behavior after removals, and fresh startup or representative save loading where affected. Remove unused source in manageable groups rather than treating an entire inherited subsystem as orphaned because one entry point was replaced.
 
 ## State and verification contract
 

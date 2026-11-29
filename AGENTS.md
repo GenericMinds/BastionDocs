@@ -9,3 +9,4 @@
 - For a system change, update its specification, affected decision entries, acceptance coverage, and evidence as appropriate. Do not claim gameplay verification from a build or tooling check.
 - BMAD's project root is the parent Bastion directory. Planning output belongs in planning-artifacts/ and implementation tracking in implementation-artifacts/. Generated proposals do not supersede owner decisions.
 - Validate relative links, stable-ID coverage, and Markdown diffs before finishing documentation changes. Code guidance remains in the respective server/client repository.
+- Apply the owner's orphaned-code cleanup standard in [stock-content.md](specs/stock-content.md); record compatibility exceptions and removal evidence with the affected implementation.

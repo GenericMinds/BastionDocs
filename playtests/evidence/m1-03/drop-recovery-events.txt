@@ -1,0 +1,6 @@
+[14:20:04 INF] Loading world done (57 items, 6 mobiles) (0.05 seconds) <s:Server.World>
+[14:20:06 INF] Login: 127.0.0.1 Account 'survivorverify' at character list <s:Server.Misc.AccountHandler>
+[14:20:09 INF] Shutting down <s:Server.Core>
+[14:20:27 INF] Loading world done (57 items, 6 mobiles) (0.03 seconds) <s:Server.World>
+[14:20:37 INF] Login: 127.0.0.1 Account 'survivorverify' at character list <s:Server.Misc.AccountHandler>
+[14:21:08 INF] Shutting down <s:Server.Core>
