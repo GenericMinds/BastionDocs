@@ -143,6 +143,7 @@ This is an engineering ordering proposal, not a requirement to answer every ques
 
 | D017 | 2026-11-29 | Confirmed prototype rates and isolation | Owner selected inherited ModernUO defaults as the repair comparison, targeting half expected Carpentry gain and one-tenth expected Dexterity gain, subject to active-playtime verification. Owner also approved disabling inherited automatic skill/stat gains for prototype Survivors while retaining ordinary action results; validated repair is initially the only learning adapter. These are provisional rates, not final balance or final mastery ceilings. See [test profile](planning-artifacts/m1-04-repair-test-profile.md). |
 
+| D018 | 2026-11-29 | Confirmed bounded world implementation | Owner approved proceeding with the compact chapel, salvage, lookout, farm, hollow-return and optional occupied-village plan in the [starting-world spec](implementation-artifacts/spec-mvp-starting-world.md). Deliver reproducible isolated map assets and opt-in once-per-save population, retaining the dagger-only start and finite shared resources. Names remain descriptive; death/needs/essential-roster policies and final encounter tuning are not selected. [Implementation evidence](implementation-artifacts/mvp-starting-world-verification.md) is separate from gameplay acceptance. |
 
 ## Corrections and superseded directions
 

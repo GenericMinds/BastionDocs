@@ -6,6 +6,8 @@ Design baseline; gameplay implementation and acceptance have not been verified. 
 
 ## Status and purpose
 
+The owner approved the compact chapel–salvage–lookout–farm–hollow layout and optional village edge for implementation in the [starting-world spec](../implementation-artifacts/spec-mvp-starting-world.md). Its opt-in blockout, finite shared objects and seed-once population are implemented; [verification](../implementation-artifacts/mvp-starting-world-verification.md) records automated and isolated persistence results. This authorizes the bounded prototype without adopting final names, lore, numeric balance, stealth, death or survival policies. The broader gameplay acceptance below remains not run.
+
 The hidden encampment and untrained dagger-only start are confirmed (C14, C30–C37, C41, C44–C45). The forest chapel, food request, supply site, and lesser village commander are the current proposed arrangement. Full geographic and atmospheric context is maintained in [starting region](../lore/starting-region.md).
 
 ## Proposed playable sequence
