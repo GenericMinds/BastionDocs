@@ -24,7 +24,7 @@ Establish a documented server/client/data combination that builds, connects two 
 ## Remaining bounded work
 
 1. Initial entry-point inspection and a bounded [M1 plan](../planning-artifacts/m1-implementation-plan.md) are complete; extend the [audit](../planning-artifacts/m1-source-audit.md) for every system enabled by implementation.
-2. D005–D007 resolve attribute representation, prototype learning direction, and the main session-eligibility rule. Specify numeric starting values, detailed learning criteria, remaining session edge cases, and the essential roster before implementing dependent systems.
+2. D005–D007 resolve attribute representation, prototype learning direction, and the main session-eligibility rule. D008–D009 resolved the 20/20/20 prototype baseline; M1-01 verified session handling and M1-04 delivered bounded repair learning. The essential roster, broader adapters and final survival/pacing tuning remain unfinished. See the [completed register](completed-work.md).
 
 ## Scope boundary
 

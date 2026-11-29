@@ -6,7 +6,7 @@ The [current projects and epics](../current-projects.md) view summarizes active 
 
 This is the working delivery backlog for the [M0–M4 milestones](plan.md). Task grouping and dependency order are engineering proposals; they do not resolve open game-design decisions. The [decision register](../decisions.md) owns requirements and unresolved choices, and the [acceptance catalog](acceptance.md) owns A01–A36.
 
-An unchecked task means its outcome has not been demonstrated in this project work. Audit existing code before assuming an unchecked capability needs to be built from scratch. Check a task only with evidence, not merely because its code compiles. Retain task IDs when refining this map.
+An unchecked parent task means its full outcome has not been demonstrated; completed bounded subitems are recorded below and in the [completed register](completed-work.md). Audit existing code before assuming an unchecked capability needs to be built from scratch. Check a task only with evidence, not merely because its code compiles. Retain task IDs when refining this map.
 
 ## The finished MVP, from the player's perspective
 
@@ -65,11 +65,11 @@ flowchart TD
 **Milestone:** audit in M0; implement incrementally through M1–M4. **Depends on:** F06–F07 for runtime verification.
 
 - [x] **K01** Initial audit of inherited timers, expiry, initialization, serialization, and session transitions completed 2026-11-29. [Findings and limits](../planning-artifacts/m1-source-audit.md). Content-level seams identified; exhaustive enabled-system coverage remains K06, and no engine change is authorized by this audit.
-- [ ] **K02** Specify eligible human sessions, AFK/administrative treatment, and disconnect transitions (O09).
+- [x] **K02** First session policy specified and verified: ordinary in-world players including AFK/dead count; staff-only and selection do not. [Evidence](../implementation-artifacts/m1-01-verification.md).
 - [ ] **K03** Implement a persisted gameplay clock and pause/resume behavior while networking, saving, and administration remain available.
-  - M1-01 clock/probe implemented and tested; see [verification](../implementation-artifacts/m1-01-verification.md). K03 remains open for integration into consequential gameplay timers.
+  - [x] M1-01 clock/probe implemented and tested; see [verification](../implementation-artifacts/m1-01-verification.md). K03 remains open for integration into consequential gameplay timers.
 - [ ] **K04** Establish stable identity/reference and repeat-safe initialization patterns for custom people, structures, resources, and events; document version/migration handling.
-- [ ] **K05** Demonstrate last-human disconnect and restart during a representative timed operation: remaining work stays unchanged, no catch-up or duplicate result occurs.
+- [x] **K05** Representative clock/probe disconnect and restart verified: unchanged remaining work and no catch-up/duplicate completion. [Evidence](../implementation-artifacts/m1-01-verification.md). All-system coverage remains K06.
 - [ ] **K06** Maintain a timer audit as systems are enabled, including movement, combat, AI, hunger/thirst, production, training, learning, resource replenishment, and corpse/object expiry.
 
 **Done when:** each enabled system uses the agreed time and persistence contracts. Full coverage is required at release, even if early verification uses only a small operation. **Acceptance:** A11–A13, A17–A19, A26–A27. [Specification](../specs/world-time.md).
@@ -79,10 +79,12 @@ flowchart TD
 **Milestone:** M1. **Depends on:** working assets/client/server; K04 for persistent population.
 
 - [ ] **W01** Define a compact original region layout, map dimensions/slot, arrival coordinates, paths, resource opportunities, danger areas, and expansion boundaries. Keep proposed geography and names labeled.
+  - [x] Authored 256×256 prototype layout, arrival, routes, resources and danger locations delivered. Expansion-boundary design remains open. [Evidence](../implementation-artifacts/mvp-starting-world-verification.md).
 - [ ] **W02** Prove terrain, statics, collision, regions, and movement match on server and both clients.
 - [ ] **W03** Establish a repeatable asset pipeline: import one custom visual asset and one original animated creature; verify directions, frames, offsets, and client delivery.
 - [ ] **W04** Populate the hidden, desperate encampment and peasant guards with pitchforks and torches. If adopted, use the concealed forest chapel arrangement.
 - [ ] **W05** Audit and disable conflicting active stock destinations, spawns, initialization, quests, vendors, loot, magic access, travel, guards, housing safety, and starter grants. Verify fresh and saved worlds separately.
+  - [x] Initial 18-discipline server locks/client hiding verified, including Cartography. Broader stock-content audit and main-runtime rollout remain. [Evidence](../implementation-artifacts/discipline-availability-verification.md).
 - [ ] **W06** Add and test the minimum ambience and visual danger cues for the region; distinguish static scenery from structures intended to change.
 
 **Done when:** ordinary players enter the intended world, can navigate it, and cannot use inherited content to bypass its rules. **Acceptance:** A02–A03, A18, A28–A29, A33. [World design](../lore/starting-region.md), [content isolation](../specs/stock-content.md).
@@ -94,9 +96,12 @@ flowchart TD
 - [ ] **P01** Prototype baseline and clothing resolved by D008–D009: human 20/20/20, zero earned advancement, built-in undergarments without clothing items. Client presentation is verified in M1-03; survival-resource tuning remains open (O15).
 - [x] **P02** Survivor-only ordinary creation verified in [M1-02 server](../implementation-artifacts/m1-02-verification.md) and [M1-03 client](../implementation-artifacts/m1-03-verification.md): zero trained skills, no allocation/profession bonuses or starting reputation, one ordinary dagger and no other gameplay supplies. Functional base attributes and zero earned advancement are shown separately. This is creation evidence, not full A01 gameplay acceptance.
 - [ ] **P03** Specify the first skill/stat advancement policy, including failed attempts, repeated useful work, trivial loops, caps, and feedback (O07). Do not silently adopt daily quotas or forced activity rotation.
+  - [x] Repair policy and provisional rates implemented; final pace and broader disciplines remain. [Evidence](../implementation-artifacts/m1-04-verification.md).
 - [ ] **P04** Audit all gain routes and enforce that policy on the server, separating action results from learning eligibility. Persist any required eligibility/deduplication state.
+  - [x] Repair eligibility, finite allowance and inherited-gain isolation implemented. [Evidence](../implementation-artifacts/m1-04-verification.md).
 - [ ] **P05** Demonstrate basic mundane interaction/combat and useful survival work from the actual start; demonstrate both skill and stat development and open development across disciplines.
 - [ ] **P06** Verify representative manual/automated repetition, low-skill paths, trainers, scripted rewards, reconnect, and restart cannot bypass the policy. Define the first visible recognition behavior without starting hero status (O18).
+  - [x] Repair repeat/reconnect/restart safeguards verified; broader action routes and recognition remain. [Evidence](../implementation-artifacts/m1-04-verification.md).
 
 **Done when:** a normal player can help immediately and earn understandable development without artificial training loops. **Acceptance:** A01, A04, A21–A26. [Specification](../specs/progression.md).
 
@@ -107,6 +112,7 @@ flowchart TD
 - [ ] **S01** Specify initial food/water access, needs, warning stages, shortages, reserves, and consumption for players and NPCs (O08).
 - [ ] **S02** Implement actual scarce provisions, needs, storage, transfer, and consumption; keep beginner acquisition possible without unavailable tools or skills.
 - [ ] **S03** Implement a small useful gathering/cooking/crafting/repair loop with real inputs, outputs, and infrastructure. Distinguish production from advancement eligibility.
+  - [x] Finite-material repair and shared storage verified in the prototype; ordinary starting-world hammer acquisition remains. [Evidence](../implementation-artifacts/m1-04-verification.md).
 - [ ] **S04** Define crude early equipment and later quality-gear boundaries, plus scarce gold sources/sinks and any vendor behavior (O16). Audit every acquisition route.
 - [ ] **S05** Verify concurrent transfers, repeat deliveries, crafting/salvage, loot, vendor sales, restart, and empty-world time conserve resources and do not create supply/gold farming loops.
 
@@ -142,8 +148,11 @@ flowchart TD
 - [ ] **CST01** Define the first shelter/storage/workstation/defense catalog and terrain/support/reachability rules (O05). Full eventual freedom remains the destination.
 - [ ] **CST02** Define shared membership, command, storage, building, demolition, theft, and PvP permissions before enabling conflicting actions (O06).
 - [ ] **CST03** Implement placement and resource costs at valid player-chosen locations, with persistent condition and ownership/control references.
+  - [x] Supply-pile valid placement, costs and persisted condition verified. [Evidence](../implementation-artifacts/construct-lifecycle-verification.md).
 - [ ] **CST04** Implement repair, damage, destruction, and selected salvage behavior; ensure residents and enemies can interact with defenses and access required spaces.
+  - [x] Supply-pile three-state art, hostile damage, spill and rebuild verified. General enemies and protected-origin wreck clearing remain. [Evidence](../implementation-artifacts/construct-lifecycle-verification.md).
 - [ ] **CST05** Test invalid placement, unauthorized actions, duplicate placement/retry, reload, and destruction/rebuilding. Do not resurrect destroyed structures through initialization.
+  - [x] Bounded construction placement/retry/restart/destruction checks verified; wider permissions/catalog remain. [Evidence](../implementation-artifacts/construct-lifecycle-verification.md).
 
 **Done when:** a functional community can exist away from preset hubs and its construction has persistent consequences. **Acceptance:** A07–A08, A10, A14, A18–A19. [Specification](../specs/construction.md).
 
@@ -194,33 +203,14 @@ flowchart TD
 
 **Done when:** the [acceptance catalog](acceptance.md) has evidence for the agreed release scope, the full loop is practically playable, and the tested setup can be reproduced. Final balance remains tunable, but confirmed behavior cannot be silently removed to declare completion.
 
-## Work backward: what should we tackle next?
+## Recommended next work packet
 
-| Desired proof | What it needs first | Earliest useful action |
-| --- | --- | --- |
-| A complete, durable survival game | Integrated systems and honest playtest evidence | Establish the runtime and verification environment. |
-| A community survives or falls meaningfully | People, supplies, construction, trained defenders, timed threats | Establish persistent identities and the shared clock after baseline startup. |
-| Rescue changes one shared world | A reachable region, ordinary players, NPC identity, save/reload | Prove two clients observe the same saved change. |
-| The opening is useful at zero training | Actual creation state, necessities, readable danger, chosen gain policy | Resolve the functional start and progression policy alongside early runtime work. |
-| Any in-client evidence | Compatible executable builds, protocol, and game data | **F03–F05: inspect, locate assets, and build.** |
+1. Integrate finite carpentry-hammer acquisition into the authored starting world, retaining the dagger-only start. Verify ordinary Survivors can obtain wood/tools, build, store supplies and repair together.
+2. Measure Carpentry and Dexterity gains over active playtime against the agreed inherited baseline; provisional rates are implemented, final pacing is not proven.
+3. Implement the approved clearing of player-built wrecks with persistent origin protection for authored/procedural objects. Integrate appropriate world enemies separately from the isolated hostile fixture.
+4. Continue the worldmap stream with the full ordinary-player route and cooperative supply return. Then connect needs/provisioning and the opening before broader rescue, militia, assaults and death/recovery.
 
-### Recommended next work packet
-
-**M1-01 through M1-03 implemented within their bounded scope. Server orphan cleanup is also complete. Next: settle M1-04 learning rates/caps and failure credit.** [Client creation evidence](../implementation-artifacts/m1-03-verification.md) and [server cleanup evidence](../planning-artifacts/m1-source-audit.md#d010-cleanup-follow-up-after-survivor-replacement). D011–D012 select repair/Carpentry/Dexterity and a finite allowance per genuine need; see the [policy draft](../planning-artifacts/m1-04-learning-policy-proposal.md) for remaining choices before coding. Inherited timer conversion remains separate work.
-
-The [source audit](../planning-artifacts/m1-source-audit.md) and [bounded M1 plan](../planning-artifacts/m1-implementation-plan.md) are complete. D005–D007 record the owner’s prototype directions. The following inspection scope remains the basis for implementation and follow-up audits:
-
-F01–F07 are complete. Inspect inherited creation and starter grants (P01–P04), time/session/persistence hooks (K01), and stock initialization (W05). Record exact source paths, reusable behavior, conflicts, and any engine changes requiring approval.
-
-Apply the D005–D007 prototype directions while specifying the remaining numeric baseline, learning criteria, and session edge cases. Keep unselected details labeled as proposals.
-
-**Finish line:** a persisted clock and test operation that preserve remaining work across final-player disconnect and restart, with login and saves still working. This does not by itself prove complete world pause. Final place names, later holy lore, a full equipment catalog, and continent design need not delay it.
-
-### Suggested first custom playable target after foundation
-
-A normal Survivor arrives in a tiny original area, obtains and returns real necessities, and sees the same stockpile state from a second client after restart. Include one valid advancement example and one rejected repetition loop, and verify that needs/work pause with everyone disconnected. If the chapel opening is adopted, use its avoidance route for this test.
-
-This combines small parts of 02–06 into an early playable result. It is a proposed intermediate target, not the entire MVP and not a replacement for rescue, construction, defense, death, or genuine loss.
+A next wooden recipe and quality progression still need design. This proposed order adds no new gameplay decisions. See [completed work](completed-work.md) and [current projects](../current-projects.md); do not reschedule M1-01–M1-04 as unimplemented.
 
 ## Maintenance
 

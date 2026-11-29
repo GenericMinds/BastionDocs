@@ -1,0 +1,137 @@
+{
+  "date": "2026-11-29",
+  "scope": "Current MVP status and completed-work audit",
+  "lenses": [
+    {
+      "lens": "adversarial",
+      "findings": [
+        {
+          "location": "mvp-todo-map: next packet",
+          "finding": "M1-04 incorrectly scheduled before coding",
+          "resolution": "Replaced with tool integration, pacing and approved clearing."
+        },
+        {
+          "location": "mvp-todo-map: K02",
+          "finding": "Resolved session policy unchecked",
+          "resolution": "Marked bounded session policy complete with evidence."
+        },
+        {
+          "location": "mvp-todo-map: K03\u2013K05",
+          "finding": "Completed clock evidence hidden",
+          "resolution": "Checked clock subitem and representative K05; broader persistence/timers remain open."
+        },
+        {
+          "location": "mvp-todo-map: W01",
+          "finding": "Delivered layout hidden",
+          "resolution": "Added completed layout subitem; expansion boundaries remain open."
+        },
+        {
+          "location": "mvp-todo-map: P03\u2013P06/S03",
+          "finding": "Repair delivery hidden",
+          "resolution": "Added policy/enforcement/repetition/repair subitems; broad tasks remain open."
+        },
+        {
+          "location": "mvp-todo-map: CST03\u2013CST05",
+          "finding": "Construction delivery hidden",
+          "resolution": "Added bounded lifecycle subitems."
+        },
+        {
+          "location": "plan: M2",
+          "finding": "Incorrect not-started state",
+          "resolution": "Changed to partial construction/storage delivery."
+        },
+        {
+          "location": "m0-foundation and plan",
+          "finding": "Resolved baseline still pending",
+          "resolution": "Recorded resolved baseline, repair policy and remaining roster/tuning."
+        },
+        {
+          "location": "starting-world: repair instructions",
+          "finding": "Obsolete dagger interaction",
+          "resolution": "Corrected hammer requirement and missing ordinary acquisition."
+        },
+        {
+          "location": "current-projects: Carpentry",
+          "finding": "New recipe hides existing integration gap",
+          "resolution": "Prioritized hammer acquisition and integrated playtest."
+        },
+        {
+          "location": "mvp-todo-map/current-projects: locks",
+          "finding": "Completed locks lack status/evidence entry",
+          "resolution": "Added completed subsection, verification link and backlog subitem."
+        },
+        {
+          "location": "README: status",
+          "finding": "Stale chronology/counts omit deliveries",
+          "resolution": "Replaced with current summary and completed register."
+        }
+      ]
+    },
+    {
+      "lens": "edge-case-hunter",
+      "findings": [
+        {
+          "location": "starting-world: repair",
+          "finding": "Fresh Survivor cannot use documented interaction",
+          "resolution": "Corrected requirement; acquisition remains unfinished."
+        },
+        {
+          "location": "mvp-todo-map: next packet",
+          "finding": "Already delivered policy scheduled again",
+          "resolution": "Replaced next packet."
+        },
+        {
+          "location": "mvp-todo-map: K02/K05",
+          "finding": "Verified session/pause work indistinguishable from pending",
+          "resolution": "Checked bounded outcomes with evidence."
+        },
+        {
+          "location": "mvp-todo-map: S03/CST03\u201305",
+          "finding": "Broad tasks obscure component completion",
+          "resolution": "Added checked subitems without closing parent tasks."
+        },
+        {
+          "location": "m1-implementation-plan: introduction",
+          "finding": "Contradictory story status",
+          "resolution": "Updated M1-01\u201304 status; M1-05 partial and M1-06 open."
+        }
+      ]
+    },
+    {
+      "lens": "structure",
+      "findings": [
+        {
+          "location": "mvp-todo-map: recommendations",
+          "finding": "Obsolete foundational recommendations",
+          "resolution": "Condensed into current next packet."
+        },
+        {
+          "location": "m1-implementation-plan: status",
+          "finding": "Current status buried beneath original sequence",
+          "resolution": "Updated opening summary and next action; retained scope/history."
+        },
+        {
+          "location": "current-projects: locks",
+          "finding": "Completed lock mixed with active epics",
+          "resolution": "Moved to completed components section; unlocks deferred."
+        },
+        {
+          "location": "README: status/lore",
+          "finding": "Chronology obscures present status",
+          "resolution": "Condensed and linked completed register."
+        },
+        {
+          "location": "plan: tracking",
+          "finding": "Status below entire proposed scope",
+          "resolution": "Moved current tracking above milestone scope."
+        },
+        {
+          "location": "canonical specifications/evidence/handoff",
+          "finding": "Archiving can obscure authority/break links",
+          "resolution": "Preserved canonical locations and handoff; created index instead."
+        }
+      ]
+    }
+  ],
+  "limits": "Documentation review; no new code/runtime tests. Full MVP acceptance remains unrun. Overlapping findings retained by lens."
+}

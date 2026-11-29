@@ -1,6 +1,6 @@
 # First M1 implementation packet
 
-November 29, 2026. Status: proposed engineering sequence grounded in the [source audit](m1-source-audit.md). M1-01 is implemented and verified; [evidence](../implementation-artifacts/m1-01-verification.md). Remaining stories are not implemented. This packet is an intermediate part of [M1](../milestones/plan.md), not a reduction of its custom-map, inhabitants, art, or survival requirements.
+November 29, 2026. Status: proposed engineering sequence grounded in the [source audit](m1-source-audit.md). M1-01 through M1-04 are implemented within recorded boundaries; see the [completed register](../milestones/completed-work.md). M1-05 has component evidence but integrated tool/supply access remains unfinished. M1-06 remains open for the complete ordinary-player slice. This packet is an intermediate part of [M1](../milestones/plan.md), not a reduction of its custom-map, inhabitants, art, or survival requirements.
 
 ## Intended first playable result
 
@@ -37,5 +37,9 @@ D005 chooses functional base attributes and separately shown zero earned advance
 The original region, essential NPC roster/protection (O01), safe return (O03), food/water balance (O08), and opening mechanics (O19) remain necessary for full M1. Neither this packet nor the stock baseline resolves them. Preserve ordinary loss, no player magic, the single-dagger start, and no compulsory training grind.
 
 ## Immediate next action
+
+Integrate finite hammer acquisition into the starting world and verify salvage, construction, repair and learning together with ordinary Survivors. Measure active-playtime progression before calling provisional rates slower.
+
+### Component history
 
 M1-02 server-owned creation is implemented with automated and ordinary-client restart evidence; see [verification and remaining limits](../implementation-artifacts/m1-02-verification.md). The approved prototype uses human 20/20/20 with zero earned advancement and no clothing grant (D009; built-in human body undergarments). **M1-03** matching client presentation is implemented and reviewed; see [client evidence](../implementation-artifacts/m1-03-verification.md). The [server orphan cleanup](../implementation-artifacts/m1-server-template-cleanup-verification.md) is complete. D011–D012 select repair and its shared per-need learning allowance; D017 selects provisional rates and isolated Survivor learning. M1-04 now has server code, automated tests and two-player/restart evidence; see [verification](../implementation-artifacts/m1-04-verification.md). Broader progression and world pacing remain unfinished. M1-01 is complete for the clock/probe only; connected dead ordinary players count under the owner-confirmed policy. Full-world timer integration remains unfinished.

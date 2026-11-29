@@ -6,6 +6,23 @@ Updated: November 29, 2026.
 
 These milestones are a proposed delivery sequence. The confirmed requirements remain the destination; scope reductions must not quietly replace them with fixed settlement hubs, personal copies of the world, magical or well-equipped starters, unrestricted training spam, or an already prosperous refuge.
 
+## Current tracking
+
+The [MVP todo map](mvp-todo-map.md) owns the actionable task checklist and dependency map. This document retains the milestone-level delivery scope.
+
+| Milestone | State | Evidence / next boundary |
+| --- | --- | --- |
+| M0 | In progress | Documentation/tooling baseline complete; both Release builds and existing tests passed. F01–F07 now complete: data compatibility, two-client connection, save/restart, and isolated restore passed. Initial source audit and M1 stories are recorded; D005–D007 narrow key choices. Prototype baseline and repair-learning policy are delivered; essential roster and broader tuning remain. See [M1 plan](../planning-artifacts/m1-implementation-plan.md). See [runtime evidence](../operations/foundation-runtime.md). |
+| M1 | In progress | Persisted active-time probe and server-owned Survivor creation verified; matching client UI, repair learning, authored region and chapel are verified within bounded scope. Tool acquisition, full survival/opening integration and acceptance remain. See the [M1 plan](../planning-artifacts/m1-implementation-plan.md). |
+| M2 | Partially implemented | Supply-pile construction and shared storage verified; rescue, community identities, needs, permissions and wider catalog remain. |
+| M3 | Isolated damage prototype only | Construct-hostile damage verified; trained defenders, assaults and community loss remain. |
+| M4 | Not started in this work | Full-loop evidence and endurance tuning follow working component tests. |
+
+The [acceptance catalog](acceptance.md) owns A01–A36. A34–A36 are conditional on adopting the current opening proposal. [M0](m0-foundation.md) records the immediate bounded work.
+
+Audit clock and save semantics in M0 and test them incrementally; do not postpone discovering incompatible inherited timers until M4. Preserve the original milestone sequence as a proposal rather than silently treating every implementation detail as approved.
+
+
 ### M0. Documentation and foundation
 
 - Create the maintained documentation set and decision log.
@@ -57,22 +74,6 @@ These milestones are a proposed delivery sequence. The confirmed requirements re
 One compact authored region, the fixed hidden encampment, a dagger-only untrained peasant start, a small build catalog usable at player-chosen sites, a handful of survivors with an explicit essential-NPC subset, meaningful mundane progression, food/water survival, scarce gold and crude equipment, peasant militia, a small enemy roster, and one complete demonic threat/assault implementation form a useful first complete slice.
 
 The portal-opening role is a proposed first threat implementation because its source, attackers, and interruption are easy to communicate. Preserve the other archetypes in architecture and design; do not imply all three are already implemented. Exact first-release inclusion remains a scope decision.
-
-## Current tracking
-
-The [MVP todo map](mvp-todo-map.md) owns the actionable task checklist and dependency map. This document retains the milestone-level delivery scope.
-
-| Milestone | State | Evidence / next boundary |
-| --- | --- | --- |
-| M0 | In progress | Documentation/tooling baseline complete; both Release builds and existing tests passed. F01–F07 now complete: data compatibility, two-client connection, save/restart, and isolated restore passed. Initial source audit and M1 stories are recorded; D005–D007 narrow key choices. Detailed baseline/learning criteria and essential roster remain. See [M1 plan](../planning-artifacts/m1-implementation-plan.md). See [runtime evidence](../operations/foundation-runtime.md). |
-| M1 | In progress | Persisted active-time probe and server-owned Survivor creation verified; matching client UI is implemented and reviewed with 181 tests plus live creation/reconnect evidence. Learning eligibility, shared supplies, and opening choices remain. See the [M1 plan](../planning-artifacts/m1-implementation-plan.md). |
-| M2 | Not started in this work | Needs persistent identities, permissions, provisions, and a usable construction catalog. |
-| M3 | Not started in this work | Needs trained/equipped defenders, threat policy, and loss semantics. |
-| M4 | Not started in this work | Full-loop evidence and endurance tuning follow working component tests. |
-
-The [acceptance catalog](acceptance.md) owns A01–A36. A34–A36 are conditional on adopting the current opening proposal. [M0](m0-foundation.md) records the immediate bounded work.
-
-Audit clock and save semantics in M0 and test them incrementally; do not postpone discovering incompatible inherited timers until M4. Preserve the original milestone sequence as a proposal rather than silently treating every implementation detail as approved.
 
 ## Source and maintenance
 

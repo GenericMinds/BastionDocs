@@ -6,11 +6,14 @@ This is the current work overview. The owner identified **Crafting Overhaul** an
 
 | Epic | Current state | Delivered or verified | Next unfinished work |
 |---|---|---|---|
-| **Carpentry Overhaul** | In progress; first useful-work prototype verified | Finite salvaged wood and hammer-based supply repair; shared storage; meaningful repair outcomes can teach Carpentry and Dexterity under provisional rates. | Define the next useful wooden recipe, material sourcing, tools and quality progression, then connect it to the existing repair/build loop. These details still need design; other crafting disciplines are not included merely by the former umbrella name. |
+| **Carpentry Overhaul** | In progress; first useful-work prototype verified | Finite salvaged wood and hammer-based supply repair; shared storage; meaningful repair outcomes can teach Carpentry and Dexterity under provisional rates. | Integrate finite hammer acquisition into the starting world, test the existing salvage/build/repair loop with ordinary Survivors, and measure learning over active playtime. Then define the next useful wooden recipe, material sourcing and quality progression. These details still need design; other crafting disciplines are not included merely by the former umbrella name. |
 | **MVP Worldmap** | In progress; authored region and chapel pass verified within bounded checks | Reproducible 256×256 chapel–farm region; salvage, lookout, return route and optional occupied village; finite persistent population; ruined chapel furnishings and seated residents. | Ordinary-player expedition through the full route, cooperative supply return, encounter/readability checks and further world dressing. Full survival and death/recovery acceptance remain unverified. |
 | **Progression and Learning** | In progress; repair-learning adapter verified | Untrained Survivor start, functional base attributes, finite learning allowance per genuine repair need, provisional slower gains and stock-gain isolation for the prototype. | Measure progress over active playtime; add meaningful mundane learning adapters. Combat must advance more slowly than crafting, with neither faster than the agreed inherited baseline. |
 | **Player Construction and Ruins** | In progress; supply-pile lifecycle verified | Plot-free valid placement, hammer building/repair, three visual states, hostile damage, contents spill, rebuilding and persistence. | Implement clearing of destroyed player-built structures while protecting authored/procedural origins. Intact dismantling/abandonment rules remain open; general world-enemy integration remains unfinished. |
-| **Story-Locked Disciplines** | Initial lock implemented and reviewed | Server enforcement and client hiding for the 18 approved skills, including Cartography; test suites and bounded client/restart evidence passed. | Later story unlocks are deferred. Update the main runtime deliberately; remaining broader content and presentation coverage is documented in verification. |
+
+## Completed components
+
+Initial Story-Locked Disciplines is complete: [verification](implementation-artifacts/discipline-availability-verification.md). Story unlocks are deferred; main-runtime rollout remains separate. See the [completed-work register](milestones/completed-work.md) for all delivered prototypes and limits.
 
 ## Work records
 
