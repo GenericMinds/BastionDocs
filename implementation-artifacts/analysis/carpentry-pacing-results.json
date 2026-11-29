@@ -1,0 +1,78 @@
+{
+  "kind": "analytical stationary-rate estimates, not measured playtime",
+  "limits": "No travel/tools/depletion/input latency; fixed skill and stats per row; repairs assume endless genuine needs, which do not exist in the current world; initial human yield bonus omitted.",
+  "rows": [
+    {
+      "profile": "inherited-lumber-0",
+      "carpentry": 0,
+      "logs_per_minute": 26.666666666666668,
+      "seconds_per_pile": 32.5,
+      "build_skill_per_hour": 13.846153846153847,
+      "build_dex_per_hour": 0.1384615384615385,
+      "repair_skill_per_hour": 49.6551724137931
+    },
+    {
+      "profile": "inherited-lumber-20",
+      "carpentry": 0,
+      "logs_per_minute": 154.66666666666666,
+      "seconds_per_pile": 13.879310344827587,
+      "build_skill_per_hour": 32.422360248447205,
+      "build_dex_per_hour": 0.3242236024844721,
+      "repair_skill_per_hour": 66.816
+    },
+    {
+      "profile": "inherited-lumber-50",
+      "carpentry": 0,
+      "logs_per_minute": 346.6666666666667,
+      "seconds_per_pile": 11.73076923076923,
+      "build_skill_per_hour": 38.360655737704924,
+      "build_dex_per_hour": 0.3836065573770493,
+      "repair_skill_per_hour": 69.59107806691449
+    },
+    {
+      "profile": "proposed-10s-one-log-60pct",
+      "carpentry": 0,
+      "logs_per_minute": 3.5999999999999996,
+      "seconds_per_pile": 176.66666666666669,
+      "build_skill_per_hour": 2.5471698113207544,
+      "build_dex_per_hour": 0.02547169811320755,
+      "repair_skill_per_hour": 16.615384615384613
+    },
+    {
+      "profile": "proposed-10s-one-log-60pct",
+      "carpentry": 10,
+      "logs_per_minute": 3.5999999999999996,
+      "seconds_per_pile": 176.66666666666669,
+      "build_skill_per_hour": 1.3026954177897572,
+      "build_dex_per_hour": 0.013026954177897572,
+      "repair_skill_per_hour": 9.559780219780219
+    },
+    {
+      "profile": "proposed-10s-one-log-60pct",
+      "carpentry": 10.1,
+      "logs_per_minute": 3.5999999999999996,
+      "seconds_per_pile": 176.66666666666669,
+      "build_skill_per_hour": 0.5204803827493261,
+      "build_dex_per_hour": 0.013012009568733154,
+      "repair_skill_per_hour": 3.823769187296704
+    },
+    {
+      "profile": "proposed-10s-one-log-60pct",
+      "carpentry": 19.9,
+      "logs_per_minute": 3.5999999999999996,
+      "seconds_per_pile": 176.66666666666669,
+      "build_skill_per_hour": 0.45201245822102426,
+      "build_dex_per_hour": 0.011300311455525607,
+      "repair_skill_per_hour": 3.6819544039120884
+    },
+    {
+      "profile": "proposed-10s-one-log-60pct",
+      "carpentry": 20,
+      "logs_per_minute": 3.5999999999999996,
+      "seconds_per_pile": 176.66666666666669,
+      "build_skill_per_hour": 0.0,
+      "build_dex_per_hour": 0.0,
+      "repair_skill_per_hour": 0.0
+    }
+  ]
+}

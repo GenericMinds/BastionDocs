@@ -25,6 +25,10 @@ Cartography is temporarily locked/hidden alongside the current availability work
 - **Player Construction and Ruins:** [construction specification](specs/construction.md), [lifecycle implementation](implementation-artifacts/spec-player-construct-lifecycle.md), [verification](implementation-artifacts/construct-lifecycle-verification.md). Backlog: construction workstream 08.
 - **Story-Locked Disciplines:** [approved implementation specification](implementation-artifacts/spec-story-locked-disciplines.md), [stock-content boundary](specs/stock-content.md). Backlog: W05 and progression workstream 04.
 
+## Gathering and production pacing
+
+The [lumberjacking-to-Carpentry baseline](planning-artifacts/lumberjacking-carpentry-pacing.md) records inherited yield/timing, missing learning and active-time depletion integration, and a proposed experiment. It is source-derived analysis, not a live playtest or approved rate change.
+
 ## Coordination
 
 Crafting owns useful production outcomes; progression owns whether those outcomes teach and how quickly. Construction uses both but must not award repair learning through player-created damage or repeated arranged damage/rebuilds. Worldmap work supplies the places, finite resources and encounters in which these mechanics are tested.

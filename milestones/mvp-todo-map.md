@@ -206,7 +206,7 @@ flowchart TD
 ## Recommended next work packet
 
 1. Integrate finite carpentry-hammer acquisition into the authored starting world, retaining the dagger-only start. Verify ordinary Survivors can obtain wood/tools, build, store supplies and repair together.
-2. Measure wood-gathering effort/yield and Carpentry/Dexterity gains over active playtime against the agreed inherited baseline (D028); provisional rates are implemented, final pacing is not proven.
+2. Use the [gathering-to-production baseline](../planning-artifacts/lumberjacking-carpentry-pacing.md) to integrate harvesting learning, active-time depletion and persistence. Measure wood-gathering effort/yield and Carpentry/Dexterity gains over active playtime against the agreed inherited baseline (D028); provisional rates are implemented, final pacing is not proven.
 3. Implement the approved clearing of player-built wrecks with persistent origin protection for authored/procedural objects. Integrate appropriate world enemies separately from the isolated hostile fixture.
 4. Continue the worldmap stream with the full ordinary-player route and cooperative supply return. Then connect needs/provisioning and the opening before broader rescue, militia, assaults and death/recovery.
 
