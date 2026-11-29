@@ -136,6 +136,9 @@ This is an engineering ordering proposal, not a requirement to answer every ques
 
 | D013 | 2026-11-29 | Confirmed, local asset baseline | Owner agreed to copy installed UO art/data into a local Bastion asset workspace as a temporary baseline, exclude originals from Git, and replace them incrementally. This does not establish an independent asset pack or approve redistribution. GitHub remote creation remains separate. See [asset plan](planning-artifacts/bastion-assets-plan.md). |
 
+| D014 | 2026-11-29 | Confirmed, pacing direction | Progression is central to the game. Combat skills advance more slowly than crafting; attributes take sustained play to rise. Crafting must feel rewarding and meaningful, while mastery remains difficult to earn. No numeric rates, ratios or time-to-mastery adopted. Maintained in [progression](specs/progression.md#progression-pace-and-mastery). |
+| D015 | 2026-11-29 | Confirmed cap policy; grandmaster limit proposed | Owner clarified: no combined skill-point cap, while individual skill mastery ceilings remain. Exact ceilings are unselected. A possible limit on the number of grandmaster disciplines remains a proposal; no count, qualification or switching rule is adopted. See [progression](specs/progression.md#progression-pace-and-mastery). |
+
 ## Corrections and superseded directions
 
 Preserve these corrections when converting the discussion into permanent specifications:

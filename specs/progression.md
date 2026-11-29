@@ -53,6 +53,16 @@ The owner explicitly rejected the familiar behavior of repeatedly spamming actio
 
 Repeated useful work is still part of survival. Cooking genuinely needed food, supplying an encampment, producing usable equipment, and repairing damaged defenses can naturally repeat. Anti-farming rules must not make those activities pointless or prohibit the player from remaining a crafter, gatherer, or defender. An action may continue to produce its ordinary useful result even when it no longer qualifies for advancement. Whether a repeated useful action also teaches must follow the explicit progression policy.
 
+## Progression pace and mastery
+
+**Confirmed direction (D014):** leveling and progression are central to the game. Combat skills advance more slowly than crafting skills, and attributes take sustained play to increase. Crafting must provide rewarding, useful progress while mastery remains difficult to earn; faster than combat does not mean easy to maximize. Preserve immediate beginner usefulness while giving the player a long development journey. Exact ratios, hours, gain amounts and curves are not yet adopted.
+
+Compare progression through representative meaningful play, not only gain per click: combat and crafting have different action frequencies, resource costs and opportunities. A lower per-action combat award alone does not establish slower combat advancement. This is the verification approach for D014, not a selected numeric balance formula.
+
+**Confirmed cap policy (D015):** no combined skill-point limit across the character; each individual skill retains a mastery ceiling. Developing one discipline does not consume a shared skill-point budget that forces another discipline down. Exact individual ceilings are not yet selected. D012's learning allowance bounds credit from one genuine repair need, not total lifelong development or how many disciplines a character may learn.
+
+**Proposed, not confirmed:** limit how many disciplines a character can attain grandmaster status in. No number, threshold, prerequisite, grandfathering, switching or loss rule is selected. Grandmaster specialization may distinguish expertise while preserving broad useful skill development; it must not silently become a fixed class system. Attribute ceilings remain a separate unresolved choice.
+
 ## Proposed advancement model and anti-farming controls
 
 The philosophy above is confirmed. D006 (November 29, 2026) selects server-verified useful outcomes and meaningful failures where appropriate for the first prototype, excluding manufactured repetition. Exact eligibility criteria, rates, caps, and build-change policy remain open. The earlier idea of use-based improvement, with instruction and discoveries opening techniques, remains a proposal; it must not be read as approval for unrestricted gains on every action.

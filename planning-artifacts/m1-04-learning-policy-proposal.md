@@ -27,6 +27,8 @@ Keep learning separate from action success. Disabling learning does not silently
 
 ## Feedback and bounded test configuration
 
+D014 establishes the pace: crafting progresses faster than combat, attributes advance slowly, and crafting mastery still requires sustained meaningful play. Tune the repair fixture against that longer development journey; it must not become an easy route to maximum Carpentry or rapid Dexterity gains. D015 removes the combined skill-point cap while retaining individual mastery ceilings; their exact values and a possible limit on grandmaster disciplines remain unselected. The authoritative [pace and mastery rules](../specs/progression.md#progression-pace-and-mastery) govern numeric choices here.
+
 Show a concise result such as “Repair improved,” “The repair failed,” or “This work no longer teaches you,” alongside the normal resource/result feedback. Show earned skill/stat credit distinctly from base attributes. Avoid claiming the entire progression UI is covered by this prototype.
 
 Rates, caps, success probabilities, material cost, useful condition per attempt, failure credit and attribute conversion are **not adopted**. Use deterministic test configuration to prove award/no-award and persistence before playtest tuning; those fixtures must not silently become production balance. Existing stock low-skill, regular skill and stat gains must not award a second time for this activity. The implementation must explicitly state which other gain routes remain enabled or blocked before ordinary playtesting.
@@ -48,6 +50,6 @@ Rates, caps, success probabilities, material cost, useful condition per attempt,
 
 - Resolved by D011: repair/Carpentry/Dexterity is the first fixture.
 - Resolved by D012: use a finite allowance per genuine need shared by successful work and meaningful failures; manufactured damage does not mint more allowance.
-- Select provisional playtest rates/caps and failure-credit treatment once the activity is chosen. No final balance or respecialization policy is implied by approving the activity.
+- Select provisional playtest gains, individual mastery ceilings and failure credit under D014–D015. No grandmaster-count limit, final balance or respecialization policy is implied by approving the activity.
 
 Authority: [progression specification](../specs/progression.md), [D006 and O07](../decisions.md), and [bounded M1 plan](m1-implementation-plan.md). Implementation readiness requires resolving the choices above and writing the bounded M1-04 build spec.
