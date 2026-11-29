@@ -44,6 +44,7 @@ Subsequent work: server orphaned starter-template cleanup passed a zero-warning 
 
 ## Engineering and delivery
 
+- [Bastion worldbuilding skill and learned techniques](operations/skills/bastion-worldbuilding/SKILL.md): reusable map authoring, art selection, NPC staging and verification workflow; invoke as `$bastion-worldbuilding` after installation.
 - [BastionAssets local baseline and replacement plan](planning-artifacts/bastion-assets-plan.md)
 - [First learning policy: confirmed choices and remaining proposals](planning-artifacts/m1-04-learning-policy-proposal.md)
 - [Server orphaned-template cleanup evidence](implementation-artifacts/m1-server-template-cleanup-verification.md)

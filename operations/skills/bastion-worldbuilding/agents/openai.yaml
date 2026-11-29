@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bastion Worldbuilding"
+  short_description: "Build and verify Bastion maps, scenery and NPC staging"
+  default_prompt: "Use $bastion-worldbuilding to build or improve a playable Bastion area and verify it in the client."
