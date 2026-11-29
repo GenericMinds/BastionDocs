@@ -25,6 +25,25 @@ Keep player-accessible abilities mundane at launch. Do not allow stock Magery, C
 
 Demons, empowered hostile cultists, mutations, abominations, and their supernatural effects remain part of the setting. Ordinary friendly NPC clergy can provide care, organization, and comfort without possessing reliable divine powers.
 
+## Story-locked disciplines
+
+**Confirmed (D024–D025); implemented with bounded verification.** Ordinary players cannot use or advance the following initially unavailable disciplines. The matching client hides their skill entries, spell/ability controls and macro choices; the server rejects requests independently of client presentation. See [verification and limits](../implementation-artifacts/discipline-availability-verification.md).
+
+| Family | Locked disciplines |
+|---|---|
+| Spellcasting | Magery, Chivalry, Necromancy, Mysticism, Spellweaving |
+| Magical support/crafting | Evaluating Intelligence, Meditation, Spirit Speak, Inscription, Imbuing |
+| Bard | Musicianship, Peacemaking, Discordance, Provocation |
+| Martial disciplines | Bushido, Ninjitsu, including special moves |
+| Poison | Poisoning; player poison production, application and offensive effects |
+| Mapping | Cartography, pending a redesigned mapping concept |
+
+The Cartography restriction does not hide the world map, minimap or ordinary navigation UI. Mapping redesign remains deferred; inherited mapmaking and undecoded treasure-map decoding are blocked.
+
+Resisting Spells and Focus remain available. Mundane combat, hiding, crafting and first aid retain their existing availability. Enemy supernatural powers and incoming poison hazards remain dangerous; staff retain testing access. Do not erase stored skill values, renumber skill/spell IDs or corrupt saved shortcuts. Skill-list lock arrows control ordinary advancement preference and are not an unlock mechanism.
+
+Later stories may reveal these disciplines and grant access to the character who earns it. The initial implementation supplies availability policy and client synchronization, not story content, a grant command or persistent story entitlements. Reviewed passive Meditation, Bushido, Ninjitsu and Spirit Speak paths also honor availability without erasing stored training. General magical equipment properties still require their own content audit; discipline locks are not proof those broader systems have been removed. See the [implementation specification](../implementation-artifacts/spec-story-locked-disciplines.md) for scope and evidence status.
+
 ## Confirmed Survivor starting experience
 
 MVP character creation offers Survivor as its only class. The character is a nobody peasant, with no established fame, glory, renown, or special standing. Remove selectable combat, crafting, magical, and advanced profession templates from the player flow. There is no starting skill allocation, stat allocation, or background package that grants a developed build. Appearance and naming choices can remain, subject to the setting.

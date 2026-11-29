@@ -147,6 +147,12 @@ This is an engineering ordering proposal, not a requirement to answer every ques
 
 ## Corrections and superseded directions
 
+### Story-locked disciplines — November 29, 2026
+
+- **D025 — Confirmed Cartography deferral:** owner added Cartography to the locked/hidden skills while the mapping concept is redesigned. Preserve world-map/minimap navigation; no replacement mapping or exploration mechanics are selected. This extends D024's availability catalog without making mapmaking magical or defining a story-unlock requirement for it.
+
+- **D024 — Confirmed initial discipline locks and presentation:** lock player Magery, Chivalry, Necromancy, Mysticism, Spellweaving, Poisoning, Musicianship, Peacemaking, Discordance, Provocation, Evaluating Intelligence, Meditation, Spirit Speak, Inscription, Imbuing, Bushido and Ninjitsu. Hide unavailable skills and related abilities in the client and enforce the restriction on the server. Resisting Spells and Focus remain available. Block player poison crafting, application and offensive effects; retain enemy powers and incoming poison hazards. Future story arcs can provide personally earned access; no story or unlock criteria are implemented by this decision. Preserve saved values and stable IDs. See [progression](specs/progression.md#story-locked-disciplines) and the [implementation record](implementation-artifacts/spec-story-locked-disciplines.md).
+
 ### Construction follow-ups — November 29, 2026
 
 - **D019 — Confirmed visual target:** repairable/buildable constructs require distinct destroyed, damaged and repaired sprites so condition is visible in-world. The one-sprite repair fixture does not yet satisfy this target. State thresholds, asset selection and destruction/rebuild semantics remain open.

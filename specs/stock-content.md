@@ -30,6 +30,10 @@ The intended result is our world and our rules. Use selective replacement and cl
 - **Death:** stock protected-item and newcomer behavior can contradict full carried-item loss [T12][T13][T14].
 - **Feature selection:** era settings and feature flags are controls, not a guarantee that all unwanted source, instances, startup behavior, or assets are gone. Changing an era also affects other mechanics [T23][T24].
 
+### Current discipline isolation work
+
+D024 locks and hides the initial supernatural, bard and poison player disciplines listed in [progression](progression.md#story-locked-disciplines). The [implementation specification](../implementation-artifacts/spec-story-locked-disciplines.md) tracks enforcement and verification. Spell classes, skill IDs, item types and client definitions remain live dependencies for hostile NPCs, supported saves, staff tests and future story unlocks; they are not orphaned merely because ordinary players cannot currently use them.
+
 ## Cleanup sequence
 
 **Confirmed engineering standard (D010):** remove inherited code when it becomes orphaned and no longer used. Replacement work includes deleting obsolete class/profession templates, unreachable screens, and their unused helpers once verified; do not leave them indefinitely merely because they came from upstream. Apply this as each affected feature is replaced, without waiting for the whole custom gameplay loop.

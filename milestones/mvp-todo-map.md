@@ -2,6 +2,8 @@
 
 Updated: November 29, 2026.
 
+The [current projects and epics](../current-projects.md) view summarizes active work, including Carpentry Overhaul and MVP Worldmap. This checklist retains the detailed task IDs and release-wide scope.
+
 This is the working delivery backlog for the [M0–M4 milestones](plan.md). Task grouping and dependency order are engineering proposals; they do not resolve open game-design decisions. The [decision register](../decisions.md) owns requirements and unresolved choices, and the [acceptance catalog](acceptance.md) owns A01–A36.
 
 An unchecked task means its outcome has not been demonstrated in this project work. Audit existing code before assuming an unchecked capability needs to be built from scratch. Check a task only with evidence, not merely because its code compiles. Retain task IDs when refining this map.

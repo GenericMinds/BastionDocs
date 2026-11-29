@@ -4,6 +4,8 @@ Bastion is an original medieval apocalypse survival game built with **BastionSer
 
 ## Start here
 
+See [Current projects and epics](current-projects.md) for Carpentry Overhaul, MVP Worldmap and the other active workstreams, with current evidence and next steps.
+
 1. [Vision](vision.md): the game we are building and the experience to preserve.
 2. [Decision register](decisions.md): 46 confirmed decisions, 19 open choices, and subsequent session decisions.
 3. [Delivery plan](milestones/plan.md) and [M0 foundation](milestones/m0-foundation.md): current scope and next evidence needed.
