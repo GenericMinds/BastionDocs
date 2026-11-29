@@ -51,9 +51,9 @@ The [construction implementation spec](../implementation-artifacts/spec-player-c
 - Use a carpentry hammer for building, repairing and rebuilding, including the existing repair activity. Survivors still start with their dagger and required backpack; hammers must be acquired in the world.
 - Storage and repair remain shared. Destruction spills the actual stored items onto the ground once and leaves a wreck that players can rebuild using materials. Rebuilding does not recreate spilled goods.
 - Hostiles prefer fighting players, then attack nearby constructs within their existing territory restrictions. Each attack deals **5% of maximum condition**, not remaining condition. The prototype interval is five active seconds. Twenty hits destroy a fully repaired pile; multiple enemies can shorten the time to destruction.
-- New construction, enemy damage and rebuilding create no learning allowance. Existing approved repair needs retain their finite shared allowance. Trusted hostile incidents that can create new learning needs require separate design and implementation.
+- D026 removes the per-need learning allowance. Completed resource-consuming supply-pile builds can teach at the provisional Carpentry/Dexterity rates. Player-pile repair/rebuild still does not teach until trusted hostile incidents can be distinguished from player-arranged damage. Genuine authored repair needs teach without a quota. D027 uses ordinary boards/logs and accepts saved legacy wood; see [progression](progression.md).
 
-Provisional test costs are 10 salvaged wood and 10 active seconds to build. Repair/rebuild attempts cost one wood and five active seconds; successful work restores 20 condition points. These are disposable prototype settings, not final construction economy or siege balance. Private ownership, demolition, the wider catalog and long-term tool economy remain open.
+Provisional test costs are 10 ordinary wood (combined regular boards/logs, with legacy wood accepted) and 10 active seconds to build. Repair/rebuild attempts cost one wood and five active seconds; successful work restores 20 condition points. These are disposable prototype settings, not final construction economy or siege balance. Private ownership, demolition, the wider catalog and long-term tool economy remain open.
 
 ### Clearing ruins and preserving generated geography
 

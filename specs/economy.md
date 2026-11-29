@@ -14,6 +14,10 @@ Food and drinkable water are necessities for players and ordinary NPCs. Both are
 
 Actual inventories and world stores must account for inputs and outputs. A delivery moves food once; a workshop requires real ingredients and infrastructure. Essential NPC survival does not create provisions. A river is not proof of abundant potable water.
 
+## Wood acquisition and progression
+
+D027 uses ordinary wood for building and repair. D028 requires substantial lumberjacking effort, measured with material consumption and Carpentry gains; exact yields, timings, tool requirements and replenishment remain open. Resource costs constrain progression only if acquiring the resource actually costs effort. See [progression](progression.md) for the authoritative learning rules. Inherited harvesting has not been retuned by the resource-backed repair change.
+
 ## Proposed acquisition ledger
 
 Before enabling a content source, document its item/resource, quantity, eligibility, source stock, replenishment, progression phase, and consumption or transfer destination. Do not treat a small early drop chance as a late-access gate.

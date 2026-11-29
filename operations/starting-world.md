@@ -45,7 +45,7 @@ The authored NPCs, supplies and arrival coordinates remain unchanged, but an arb
 | Location | Coordinates (Trammel, Z=0) | Contents |
 | --- | --- | --- |
 | Chapel | 48,64 | Arrival; two residents; damaged repair crate at 43,57; separate usable shared storage at 45,57 |
-| Woodland salvage | 82,72 | Broken-cart-labelled crate containing 30 existing SalvagedWood |
+| Woodland salvage | 82,72 | Broken-cart-labelled crate containing 30 ordinary boards on new seeds; existing saved wood remains usable |
 | Forest verge | 122,64 | Frightened peasant lookout, broken wall/rocks, directions and route choice |
 | Farm | 160,100 | Eight edible bread loaves at 160,98; two water pitchers, five measures each, at 162,98 |
 | Southern hollow route | 96,152 | Split-rock landmark and alternate approach to the chapel |

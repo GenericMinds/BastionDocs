@@ -16,7 +16,7 @@ See [Current projects and epics](current-projects.md) for Carpentry Overhaul, MV
 
 The foundation and several bounded prototypes are complete: Survivor creation, active time, repair learning, supply-pile construction, the authored starting region, chapel dressing, and initial discipline locks. See the [completed-work register](milestones/completed-work.md) for evidence and limits, and [current projects](current-projects.md) for active work.
 
-MVP remains in progress. Next for Carpentry: finite hammer acquisition in the starting world, then ordinary-player testing of salvage/build/repair and active-playtime learning pace. Rescue, resident needs/work, militia, assaults, death/recovery and full-loop acceptance remain unfinished. Latest recorded suites passed 2,636 server and 190 client tests; these do not prove gameplay acceptance. Main-runtime rollout of the latest discipline locks remains separate.
+MVP remains in progress. Next for Carpentry: finite hammer acquisition in the starting world, then ordinary-player testing of salvage/build/repair and active-playtime learning pace. Rescue, resident needs/work, militia, assaults, death/recovery and full-loop acceptance remain unfinished. Latest recorded suites passed 2,646 server and 190 client tests; these do not prove gameplay acceptance. Main-runtime rollout of the latest discipline locks remains separate.
 
 ## World and lore
 

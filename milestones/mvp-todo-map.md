@@ -98,7 +98,7 @@ flowchart TD
 - [ ] **P03** Specify the first skill/stat advancement policy, including failed attempts, repeated useful work, trivial loops, caps, and feedback (O07). Do not silently adopt daily quotas or forced activity rotation.
   - [x] Repair policy and provisional rates implemented; final pace and broader disciplines remain. [Evidence](../implementation-artifacts/m1-04-verification.md).
 - [ ] **P04** Audit all gain routes and enforce that policy on the server, separating action results from learning eligibility. Persist any required eligibility/deduplication state.
-  - [x] Repair eligibility, finite allowance and inherited-gain isolation implemented. [Evidence](../implementation-artifacts/m1-04-verification.md).
+  - [x] Original repair eligibility, finite allowance and inherited-gain isolation implemented; D026 subsequently replaces the quota with resource-backed learning. [Evidence](../implementation-artifacts/m1-04-verification.md).
 - [ ] **P05** Demonstrate basic mundane interaction/combat and useful survival work from the actual start; demonstrate both skill and stat development and open development across disciplines.
 - [ ] **P06** Verify representative manual/automated repetition, low-skill paths, trainers, scripted rewards, reconnect, and restart cannot bypass the policy. Define the first visible recognition behavior without starting hero status (O18).
   - [x] Repair repeat/reconnect/restart safeguards verified; broader action routes and recognition remain. [Evidence](../implementation-artifacts/m1-04-verification.md).
@@ -206,7 +206,7 @@ flowchart TD
 ## Recommended next work packet
 
 1. Integrate finite carpentry-hammer acquisition into the authored starting world, retaining the dagger-only start. Verify ordinary Survivors can obtain wood/tools, build, store supplies and repair together.
-2. Measure Carpentry and Dexterity gains over active playtime against the agreed inherited baseline; provisional rates are implemented, final pacing is not proven.
+2. Measure wood-gathering effort/yield and Carpentry/Dexterity gains over active playtime against the agreed inherited baseline (D028); provisional rates are implemented, final pacing is not proven.
 3. Implement the approved clearing of player-built wrecks with persistent origin protection for authored/procedural objects. Integrate appropriate world enemies separately from the isolated hostile fixture.
 4. Continue the worldmap stream with the full ordinary-player route and cooperative supply return. Then connect needs/provisioning and the opening before broader rescue, militia, assaults and death/recovery.
 

@@ -1,5 +1,8 @@
 # Proposed repair test profile
 
+> Historical prototype profile: D026 supersedes the finite learning allowance and permits completed supply-pile build learning; D027 uses ordinary wood. Preserve the original comparison formulas, but use [current progression rules](../specs/progression.md) for eligibility and material behavior. D028 requires gathering-to-production pacing measurement.
+
+
 November 29, 2026. **Prototype direction approved:** the owner selected inherited ModernUO defaults, provisional 50% Carpentry / 10% Dexterity expected-gain targets, and suppression of inherited automatic learning. Active-playtime comparison remains required. Other fixture numbers are disposable engineering test inputs, not owner-selected final balance. Applies only to the isolated first learning prototype, not a complete crafting/combat progression system.
 
 ## Comparison and learning

@@ -1,5 +1,8 @@
 # First meaningful-learning prototype
 
+> Historical prototype profile: D026 supersedes the finite learning allowance and permits completed supply-pile build learning; D027 uses ordinary wood. Preserve the original comparison formulas, but use [current progression rules](../specs/progression.md) for eligibility and material behavior. D028 requires gathering-to-production pacing measurement.
+
+
 November 29, 2026. **Prototype implemented and narrowly verified; final balance remains open.** D006 confirms useful server-verified outcomes and meaningful failures, excluding manufactured repetition. D011 selects the repair activity and initial mappings; D012 selects a finite per-need allowance shared by successful work and meaningful failures. This document makes a concrete candidate for remaining O07 choices; it does not add a finished progression system or canon.
 
 ## Recommended first activity
