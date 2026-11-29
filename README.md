@@ -16,6 +16,8 @@ Documentation baseline established; M0 is in progress. Both Release builds passe
 
 ## World and lore
 
+The [rundown chapel pass](implementation-artifacts/rundown-chapel-verification.md) adds worn stone flooring, damaged furnishings, bedding, rubble and seated living residents. Client appearance, both residents' dialogue and seated poses after reconnect are verified; prone poses remain unsupported by the inspected baseline.
+
 The opt-in [starting-world implementation](implementation-artifacts/mvp-starting-world-verification.md) now supplies a reproducible 256×256 chapel–farm loop and finite persistent population. Review fixes, 2,598 server tests, 181 client tests and five route checks passed. Isolated seed/save/restart preserved the population; chapel rendering, short ordinary movement and NPC directions passed after fixing client map initialization order. [Activation instructions](operations/starting-world.md). The full expedition, encounter balance and complete death/needs gameplay remain unverified.
 
 Subsequent work: server orphaned starter-template cleanup passed a zero-warning build, all 2,544 tests and isolated world loading/save/restart; see [evidence](implementation-artifacts/m1-server-template-cleanup-verification.md). D011–D012 select the first repair-learning activity and finite per-need allowance, with rates/caps still open. D013 establishes the ignored local UO asset baseline in the new BastionAssets repository; client login/rendering from that copy passed. No independent asset pack or GitHub asset remote is claimed.

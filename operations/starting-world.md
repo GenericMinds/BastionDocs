@@ -32,6 +32,14 @@ The generator emits both primary and X MUL variants with identical hashes. TazUO
 
 For asset and route regression checks run `python BastionAssets/tools/build_starting_world.py` and `python BastionAssets/tools/test_starting_world.py`. Generate before running the server's StartingWorldTests: its file-contract test reads the ignored generated six-file pack and checks corruption/override rejection.
 
+## Updating the chapel scenery
+
+The [rundown chapel pass](../implementation-artifacts/rundown-chapel-verification.md) replaces the original grass interior and supplies static furnishings and seats. This changes all three primary map hashes and their X equivalents. An old pack with the new server assembly deliberately fails startup validation. Build the server and regenerate the pack together; close clients and stop the target server before replacing files, since both cache map data.
+
+For an existing isolated profile, back up its map pack, content assembly and full save first. Copy `map1.mul`, `map1x.mul`, `staidx1.mul`, `staidx1x.mul`, `statics1.mul`, `statics1x.mul` and `starting-world-manifest.json` from `BastionAssets/build/starting-world` into that profile's `Assets` directory, and copy the rebuilt `UOContent.dll` into `Server/Assemblies`. Any client using a separate asset copy needs the identical six files. Keep the original baseline untouched. Restart with the same settings; do not reseed or replace saves.
+
+The authored NPCs, supplies and arrival coordinates remain unchanged, but an arbitrary player or player-built object could occupy a new furnishing tile. Before updating another save, check the `chapel.statics` positions in the source against its occupants and leave players at the clear arrival point. There is no automatic relocation or production migration. The tested existing profile loaded its original population, supported movement and both seated residents' dialogue, and refused reseeding. To undo the scenery update while stopped, restore the backed-up map pack and matching content assembly together; do not reset the save or seed marker.
+
 ## Places and supplies
 
 | Location | Coordinates (Trammel, Z=0) | Contents |
@@ -64,6 +72,6 @@ All numeric settings below are under `bastion.startingWorld.` and are prototype 
 
 Restore the whole isolated save together, including its `BastionStartingWorld` registry and entity files. The registry stores the once-seeded marker plus root object/mobile references; entity serializers own inventories, hit points, positions and repair state. Missing references remain missing. A partial bootstrap claims the seed before creating objects to prevent duplication; recover a failed isolated setup using a new destination, not by resetting the marker in an existing save.
 
-The prototype has no ongoing resupply, essential-NPC designation, starvation policy, new death/respawn policy or corpse-recovery guarantee. Terrain is a simple authored blockout, with baseline artwork and sparse landmarks. Solo navigation, visual readability, combat balance, actual concealment, cooperative delivery and death/recovery still need ordinary-player playtests. This is not an independent redistributable asset pack.
+The prototype has no ongoing resupply, essential-NPC designation, starvation policy, new death/respawn policy or corpse-recovery guarantee. The chapel now has ruined furnishings, stone flooring and seated residents; the wider region remains an authored blockout with baseline artwork. Chapel rendering, short movement and dialogue are verified. Full expedition navigation, combat balance, actual concealment, cooperative delivery and death/recovery still need ordinary-player playtests. This is not an independent redistributable asset pack.
 
 The disabled New Haven creation path remains intentionally supported for existing test profiles; it is not orphaned. Existing item classes, baseline art, legacy maps and prior save types remain shared dependencies. No engine code or concurrent progression implementation was changed.
