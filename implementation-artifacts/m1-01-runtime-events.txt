@@ -1,0 +1,24 @@
+[13:21:04 INF] Bastion time: 0 ms; eligible 0; probe 0 None; remaining 0 ms; completions 0. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:21:04 INF] Bastion time: 0 ms; eligible 0; probe 1 Pending; remaining 120000 ms; completions 0. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:21:10 INF] Bastion time: 5017 ms; eligible 2; probe 1 Pending; remaining 114983 ms; completions 0. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:21:30 INF] Bastion time: 25278 ms; eligible 1; probe 1 Pending; remaining 94722 ms; completions 0. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:21:33 INF] Bastion time: 27204 ms; eligible 0; probe 1 Pending; remaining 92796 ms; completions 0. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:21:33 INF] Saving world <s:Server.World>
+[13:21:33 INF] Saving world done (0.01 seconds) <s:Server.World>
+[13:21:33 INF] Writing world save snapshot <s:Server.World>
+[13:21:33 INF] Writing world save snapshot done (0.03 seconds) <s:Server.World>
+[13:21:47 INF] Bastion time: 27204 ms; eligible 0; probe 1 Pending; remaining 92796 ms; completions 0. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:22:03 INF] Bastion time: 27204 ms; eligible 0; probe 1 Pending; remaining 92796 ms; completions 0. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:22:27 INF] Bastion time: 48676 ms; eligible 1; probe 1 Pending; remaining 71324 ms; completions 0. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:23:18 INF] Bastion time: 99406 ms; eligible 1; probe 1 Pending; remaining 20594 ms; completions 0. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:23:33 INF] Probe unchanged. Use bastion-probe <seconds: 1..86400> with no pending probe. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:23:33 INF] Probe unchanged. Use bastion-probe <seconds: 1..86400> with no pending probe. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:23:38 INF] Bastion probe 1 completed; completion count 1. <s:Server.Bastion.Time.BastionTimeSystem>
+[13:23:48 INF] Bastion time: 129491 ms; eligible 1; probe 1 Completed; remaining 0 ms; completions 1. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:23:50 INF] Saving world <s:Server.World>
+[13:23:50 INF] Saving world done (0.01 seconds) <s:Server.World>
+[13:23:50 INF] Writing world save snapshot <s:Server.World>
+[13:23:50 INF] Writing world save snapshot done (0.03 seconds) <s:Server.World>
+[13:24:06 INF] Bastion time: 131506 ms; eligible 0; probe 1 Completed; remaining 0 ms; completions 1. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:24:09 INF] Bastion time: 132923 ms; eligible 1; probe 1 Completed; remaining 0 ms; completions 1. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:24:47 INF] Bastion time: 171220 ms; eligible 1; probe 1 Completed; remaining 0 ms; completions 1. <s:Server.Bastion.Time.BastionTimeCommands>

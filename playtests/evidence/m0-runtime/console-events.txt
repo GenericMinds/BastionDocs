@@ -1,0 +1,30 @@
+[12:50:38 INF] Loading world done (0 items, 0 mobiles) (0.01 seconds) <s:Server.World>
+[12:51:07 INF] Listening: 127.0.0.1:2593 <s:Server.Network.NetState>
+[12:51:07 INF] Listening: 127.0.0.1:12000 (Pings) <s:Server.Network.PingServer>
+[12:52:20 INF] Login: 127.0.0.1 Account 'bastiontest1' at character list <s:Server.Misc.AccountHandler>
+[12:53:40 INF] Client: 127.0.0.1: Connected. [2 Online] <s:Server.Network.NetState>
+[12:53:40 INF] Client: 127.0.0.1: Connected. [2 Online] <s:Server.Network.NetState>
+[12:53:40 INF] Login: 127.0.0.1 Account 'bastiontest2' at character list <s:Server.Misc.AccountHandler>
+[12:55:01 INF] Writing world save snapshot done (0.02 seconds) <s:Server.World>
+[12:55:29 INF] Writing world save snapshot done (0.06 seconds) <s:Server.World>
+[12:56:11 INF] Loading world done (48 items, 2 mobiles) (0.04 seconds) <s:Server.World>
+[12:56:12 INF] Listening: 127.0.0.1:2593 <s:Server.Network.NetState>
+[12:56:12 INF] Listening: 127.0.0.1:12000 (Pings) <s:Server.Network.PingServer>
+[12:56:26 INF] Client: 127.0.0.1: Connected. [2 Online] <s:Server.Network.NetState>
+[12:56:26 INF] Client: 127.0.0.1: Connected. [2 Online] <s:Server.Network.NetState>
+[12:56:26 INF] Login: 127.0.0.1 Account 'bastiontest1' at character list <s:Server.Misc.AccountHandler>
+[12:56:26 INF] Client: 127.0.0.1: Connected. [2 Online] <s:Server.Network.NetState>
+[12:56:26 INF] Login: 127.0.0.1 Account 'bastiontest2' at character list <s:Server.Misc.AccountHandler>
+[12:59:29 INF] Writing world save snapshot done (0.04 seconds) <s:Server.World>
+[12:59:38 INF] Shutting down <s:Server.Core>
+[12:59:46 INF] Loading world done (48 items, 2 mobiles) (0.03 seconds) <s:Server.World>
+[12:59:46 INF] Listening: 127.0.0.1:2593 <s:Server.Network.NetState>
+[12:59:46 INF] Listening: 127.0.0.1:12000 (Pings) <s:Server.Network.PingServer>
+[13:00:00 INF] Writing world save snapshot done (0.02 seconds) <s:Server.World>
+[13:00:04 INF] Client: 127.0.0.1: Connected. [2 Online] <s:Server.Network.NetState>
+[13:00:04 INF] Client: 127.0.0.1: Connected. [2 Online] <s:Server.Network.NetState>
+[13:00:04 INF] Login: 127.0.0.1 Account 'bastiontest1' at character list <s:Server.Misc.AccountHandler>
+[13:00:04 INF] Client: 127.0.0.1: Connected. [2 Online] <s:Server.Network.NetState>
+[13:00:04 INF] Login: 127.0.0.1 Account 'bastiontest2' at character list <s:Server.Misc.AccountHandler>
+[13:00:32 INF] Writing world save snapshot done (0.03 seconds) <s:Server.World>
+[13:01:55 INF] Shutting down <s:Server.Core>

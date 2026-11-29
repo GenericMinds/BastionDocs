@@ -1,1 +1,52 @@
 # BastionDocs
+
+Bastion is an original medieval apocalypse survival game built with **BastionServer (ModernUO)** and **BastionClient (TazUO)**. This repository is the authoritative home for its specifications, lore, world decisions, architecture, and development evidence.
+
+## Start here
+
+1. [Vision](vision.md): the game we are building and the experience to preserve.
+2. [Decision register](decisions.md): 46 confirmed decisions, 19 open choices, and subsequent session decisions.
+3. [Delivery plan](milestones/plan.md) and [M0 foundation](milestones/m0-foundation.md): current scope and next evidence needed.
+4. [Acceptance catalog](milestones/acceptance.md): 36 observable checks, all currently Not run.
+5. [MVP todo map](milestones/mvp-todo-map.md): concrete workstreams, dependencies, and the recommended next work packet.
+
+## Current status — November 29, 2026
+
+Documentation baseline established; M0 is in progress. Both Release builds passed, with 2,479 server tests and 160 client tests passing. The client has 34 build warnings. [Build evidence and commands](operations/foundation-build.md) are recorded. UO data 7.0.118.46, two ordinary clients, shared equipment state through restart, and isolated backup restore are now verified; see [runtime evidence](operations/foundation-runtime.md). F01–F07 are complete. The [initial source audit](planning-artifacts/m1-source-audit.md) and [M1 implementation packet](planning-artifacts/m1-implementation-plan.md) are recorded. D005–D007 select starting-attribute representation, prototype learning direction, and session eligibility. M1-01 is implemented and reviewed: persisted active time and a timed probe passed 39 new tests and two-client save/restart checks; total server tests now 2,518. See [verification](implementation-artifacts/m1-01-verification.md). Survivor creation is next; numeric tuning and further decisions remain. No Bastion gameplay acceptance is claimed.
+
+## World and lore
+
+- [World, tone, vocabulary, and unresolved truths](lore/world.md)
+- [Starting region and proposed forest chapel opening](lore/starting-region.md)
+- [Demons and cultists](lore/enemies.md)
+- [Later magic, the Hallowed, and angels](lore/future-supernatural.md)
+
+## System specifications
+
+| Specification | Owns |
+| --- | --- |
+| [World time](specs/world-time.md) | Shared simulation, empty-world pause, remaining durations. |
+| [Survivors and communities](specs/survivors-communities.md) | Identity, rescue, needs, provisions, work, militia, essential starter protection. |
+| [Construction](specs/construction.md) | Player-selected sites, placement, condition, destruction, rebuilding. |
+| [Progression](specs/progression.md) | Survivor creation, functional starting baseline, meaningful learning, anti-farming. |
+| [Economy](specs/economy.md) | Cross-system food/water/gold/gear acquisition controls. |
+| [Death](specs/death.md) | Carried-item loss, corpse, safe return, and unresolved recovery rules. |
+| [Threats](specs/threats.md) | Corruption, pressure, assaults, distant outcomes, and aftermath. |
+| [Opening](specs/opening.md) | Proposed food request, beginner avoidance, and shared delivery state. |
+| [Stock-content isolation](specs/stock-content.md) | Controlled world baseline and removal of conflicting inherited behavior. |
+
+## Engineering and delivery
+
+- [Architecture and inspected revisions](architecture.md)
+- [Operations and verification boundaries](operations.md)
+- [BMAD setup and recovery](operations/bmad.md)
+- [Roadmap and deferred work](roadmap.md)
+- [Playtest records and evidence format](playtests.md)
+- [Technical research bibliography](references.md)
+- [Documentation maintenance guidance](AGENTS.md)
+
+## Source and authority
+
+[BASTION_CODEX_HANDOFF.md](BASTION_CODEX_HANDOFF.md) remains the unchanged initial v0.3 baseline. These topic documents are its maintained successors. If interpretation conflicts with an explicit confirmed handoff decision, preserve that decision until the owner changes it; log later changes in the decision register.
+
+Confirmed, Proposed, Open, and Deferred describe design status, not implementation progress. Lore proposals are not canon. Research references are not local compatibility tests. BMAD planning artifacts belong in planning-artifacts/ and implementation tracking in implementation-artifacts/; neither automatically overrides these decisions.

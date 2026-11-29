@@ -1,0 +1,19 @@
+[13:31:00 INF] Bastion time: 0 ms; eligible 0; probe 1 Pending; remaining 30000 ms; completions 0. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:31:04 INF] Bastion time: 2371 ms; eligible 2; probe 1 Pending; remaining 27629 ms; completions 0. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:31:06 INF] Bastion time: 4386 ms; eligible 1; probe 1 Pending; remaining 25614 ms; completions 0. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:31:08 INF] Bastion time: 5325 ms; eligible 0; probe 1 Pending; remaining 24675 ms; completions 0. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:31:08 INF] Saving world <s:Server.World>
+[13:31:08 INF] Saving world done (0.01 seconds) <s:Server.World>
+[13:31:09 INF] Writing world save snapshot <s:Server.World>
+[13:31:09 INF] Writing world save snapshot done (0.03 seconds) <s:Server.World>
+[13:31:18 INF] Bastion time: 5325 ms; eligible 0; probe 1 Pending; remaining 24675 ms; completions 0. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:31:35 INF] Bastion time: 5325 ms; eligible 0; probe 1 Pending; remaining 24675 ms; completions 0. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:32:03 INF] Bastion probe 1 completed; completion count 1. <s:Server.Bastion.Time.BastionTimeSystem>
+[13:32:04 INF] Bastion time: 31705 ms; eligible 1; probe 1 Completed; remaining 0 ms; completions 1. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:32:14 INF] Bastion time: 41538 ms; eligible 1; probe 1 Completed; remaining 0 ms; completions 1. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:32:14 INF] Saving world <s:Server.World>
+[13:32:14 INF] Saving world done (0.01 seconds) <s:Server.World>
+[13:32:14 INF] Writing world save snapshot <s:Server.World>
+[13:32:14 INF] Writing world save snapshot done (0.05 seconds) <s:Server.World>
+[13:32:34 INF] Bastion time: 41541 ms; eligible 0; probe 1 Completed; remaining 0 ms; completions 1. <s:Server.Bastion.Time.BastionTimeCommands>
+[13:32:40 INF] Bastion time: 44102 ms; eligible 1; probe 1 Completed; remaining 0 ms; completions 1. <s:Server.Bastion.Time.BastionTimeCommands>
