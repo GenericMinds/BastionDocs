@@ -1,10 +1,16 @@
 # Lumberjacking to Carpentry: baseline and next experiment
 
-November 29, 2026. **Source-derived analysis, not an in-client timing result.** D026–D028 authorize resource-backed progression, ordinary wood and substantial gathering effort. No harvesting rates or new learning formula are selected here.
+November 29, 2026. **Source-derived analysis, not an in-client timing result.** D026–D028 authorize resource-backed progression, ordinary wood and substantial gathering effort. The original analysis below preserves the inherited baseline. D030 subsequently selects an expected one-minute beginner target for ten wood; no new learning formula is selected.
 
 Server inspected: `fa6173c001a184da2c4bd3be1241b05108a568d6`. Assets: `3e073cc156fed5a669ddaa19f4f82f961d8ff3c4`. [Reproducible calculation](../implementation-artifacts/analysis/carpentry_pacing.py), [output](../implementation-artifacts/analysis/carpentry-pacing-results.json).
 
-## Findings
+## Approved follow-up: one minute for ten beginner wood
+
+D030 supersedes the intermediate D029 fifteen-percent adjustment before deployment. Scale both lumberjacking timings by 1/0.375. EJ completion delay changes from 0.9 to 2.4 seconds; the multi-effect interval changes from 1.6 to approximately 4.2667 seconds. Yield and success chance remain unchanged. At 4% success, the first ten-log success takes an expected 25 attempts × 2.4 seconds = 60 seconds. The occasional human bonus yields an eleventh log and slightly improves long-run throughput; it does not change time to the first successful batch. Gathering plus building is approximately 70 seconds under these assumptions.
+
+This is an expected beginner chopping-time target, not a guaranteed countdown: the geometric distribution has long tails (roughly a 64% chance to succeed within 25 attempts, ignoring timer/input overhead). Higher Lumberjacking still improves the rate. These remain analytical estimates, not live benchmarks. See the [implementation record](../implementation-artifacts/spec-lumberjacking-rate-reduction.md).
+
+## Findings at the inspected baseline
 
 | Current behavior | Evidence in BastionServer | Implication |
 |---|---|---|
@@ -16,7 +22,7 @@ Server inspected: `fa6173c001a184da2c4bd3be1241b05108a568d6`. Assets: `3e073cc15
 | A hatchet requires 20 Strength; lumberjacking requires the axe equipped. A normal BaseAxe starts with 150 uses; harvested successes decrement use for tools exposing IUsesRemaining. | `Items/Weapons/Axes/Hatchet.cs`, `BaseAxe.cs`, `Lumberjacking.CheckHarvest`, `Core/HarvestSystem.cs` | The starting stats support a basic hatchet, but neither axe nor hammer acquisition is deliberately supplied by the current starting seed. Dagger-only creation remains unchanged. |
 | Authored tree tile 3290 (0x0CDA) is in the harvest target list. | BastionAssets `sources/starting-world.json`; `Lumberjacking.cs` | Asset identity is compatible; reachability, targeting and the full ordinary-player route still need in-client verification. |
 
-These are local integration findings, not an upstream bug report. No inherited harvesting code was changed or externally reported.
+These are local integration findings, not an upstream bug report. The initial audit did not change or externally report inherited harvesting; D030 subsequently changes only the two lumberjacking timings.
 
 ## What the arithmetic shows
 
@@ -24,9 +30,9 @@ Assumptions: EJ, Trammel, raw stats 20/20/20, no modifiers, nominal ten-log yiel
 
 | Gathering profile | Expected logs/minute | Wood for a pile | Wood plus ten-second build |
 |---|---:|---:|---:|
-| Current, zero trained Lumberjacking | 26.67 | 22.5 s | 32.5 s |
-| Current, hypothetical 20 Lumberjacking | 154.67 | 3.88 s | 13.88 s |
-| Current, hypothetical 50 Lumberjacking | 346.67 | 1.73 s | 11.73 s |
+| Inherited baseline, zero trained Lumberjacking | 26.67 | 22.5 s | 32.5 s |
+| Inherited baseline, hypothetical 20 Lumberjacking | 154.67 | 3.88 s | 13.88 s |
+| Inherited baseline, hypothetical 50 Lumberjacking | 346.67 | 1.73 s | 11.73 s |
 | **Proposed experiment only:** ten-second attempt, one log on success, 60% beginner success | 3.60 | 166.67 s | 176.67 s |
 
 The proposed experiment reduces nominal beginner supply by about 7.4× while replacing rapid low-success clicking with fewer, longer attempts. It is a starting hypothesis, not an approved balance value or higher-skill curve. Skill gains for harvesting itself still need a matched inherited comparison.
@@ -47,4 +53,4 @@ The existing reference curve also changes sharply around 10 Carpentry and this i
 
 ## Acceptance boundary
 
-No live gathering loop, harvesting balance, full-world pause or time-to-mastery claim is made. No game code/configuration was changed during this analysis. The immediate goal is a complete measured beginner loop, not a quota system or a long artificial wait before the player can help.
+No live gathering loop, harvesting balance, full-world pause or time-to-mastery claim is made. The initial analysis changed no game code; the separately recorded D030 follow-up changes only chopping timings. The immediate goal is a complete measured beginner loop, not a quota system or a long artificial wait before the player can help.

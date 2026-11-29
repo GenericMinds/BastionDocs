@@ -30,6 +30,15 @@
       "repair_skill_per_hour": 69.59107806691449
     },
     {
+      "profile": "approved-one-minute-first-ten-wood",
+      "carpentry": 0,
+      "logs_per_minute": 10.000000000000002,
+      "seconds_per_pile": 70.0,
+      "build_skill_per_hour": 6.428571428571429,
+      "build_dex_per_hour": 0.0642857142857143,
+      "repair_skill_per_hour": 32.72727272727273
+    },
+    {
       "profile": "proposed-10s-one-log-60pct",
       "carpentry": 0,
       "logs_per_minute": 3.5999999999999996,

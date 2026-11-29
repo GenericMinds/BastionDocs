@@ -27,7 +27,7 @@ Cartography is temporarily locked/hidden alongside the current availability work
 
 ## Gathering and production pacing
 
-The [lumberjacking-to-Carpentry baseline](planning-artifacts/lumberjacking-carpentry-pacing.md) records inherited yield/timing, missing learning and active-time depletion integration, and a proposed experiment. It is source-derived analysis, not a live playtest or approved rate change.
+The [lumberjacking-to-Carpentry baseline](planning-artifacts/lumberjacking-carpentry-pacing.md) records inherited yield/timing, missing learning and active-time depletion integration, and a proposed experiment. The analysis is source-derived, not a live playtest. D030 now targets an expected minute for the first ten beginner wood through chopping timing alone; harvesting learning, tool access and active-time depletion remain unfinished.
 
 ## Coordination
 

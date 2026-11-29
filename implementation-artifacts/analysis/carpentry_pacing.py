@@ -12,7 +12,8 @@ info = next(x for x in json.loads((SERVER / 'Distribution/Data/skills.json').rea
 scale = info['StrScale'] / 100
 assert scale == .002
 harvest = (SERVER / 'Projects/UOContent/Engines/Harvest/Lumberjacking.cs').read_text()
-for expected in ('ConsumedPerHarvest = 10,', 'EffectSoundDelay = TimeSpan.FromSeconds(0.9)', 'EffectCounts = Core.AOS ? new[] { 1 }'):
+assert 'HarvestThroughput = 0.375;' in harvest
+for expected in ('ConsumedPerHarvest = 10,', 'EffectDelay = TimeSpan.FromSeconds(1.6 / HarvestThroughput)', 'EffectSoundDelay = TimeSpan.FromSeconds(0.9 / HarvestThroughput)', 'EffectCounts = Core.AOS ? new[] { 1 }'):
     assert expected in harvest, 'Source changed; re-audit harvesting assumptions'
 
 
@@ -43,6 +44,7 @@ rows=[]
 for lumber in (0,20,50):
     effective = lumber + 20 * scale * (100 - lumber)
     rows.append(row(f'inherited-lumber-{lumber}', .9, 10, effective/100))
+rows.append(row('approved-one-minute-first-ten-wood', .9 / .375, 10, .04))
 for carpentry in (0,10,10.1,19.9,20):
     rows.append(row('proposed-10s-one-log-60pct', 10, 1, .6, carpentry))
 print(json.dumps({'kind':'analytical stationary-rate estimates, not measured playtime',

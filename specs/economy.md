@@ -16,7 +16,7 @@ Actual inventories and world stores must account for inputs and outputs. A deliv
 
 ## Wood acquisition and progression
 
-D027 uses ordinary wood for building and repair. D028 requires substantial lumberjacking effort, measured with material consumption and Carpentry gains; exact yields, timings, tool requirements and replenishment remain open. Resource costs constrain progression only if acquiring the resource actually costs effort. See [progression](progression.md) for the authoritative learning rules. Inherited harvesting has not been retuned by the resource-backed repair change.
+D027 uses ordinary wood for building and repair. D028 requires substantial lumberjacking effort, measured with material consumption and Carpentry gains; yields, further timing balance, tool requirements and replenishment remain open. Resource costs constrain progression only if acquiring the resource actually costs effort. See [progression](progression.md) for the authoritative learning rules. D030 targets an expected minute to obtain the first ten wood at the fresh-Survivor baseline through longer chopping timings. Yield, success chance and recipe costs stay unchanged; harvesting learning and persisted active-time depletion remain separate work.
 
 ## Proposed acquisition ledger
 
